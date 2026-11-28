@@ -7586,5 +7586,9 @@
   "Merrimack Warriors vs. Colgate Raiders|over": {
     "captured_at": "2026-11-28T21:07:34.778163+00:00",
     "edge_type": "over"
+  },
+  "North Texas Mean Green vs. Drake Bulldogs|North Texas Mean Green|spread": {
+    "captured_at": "2026-11-28T23:07:45.326340+00:00",
+    "edge_type": "spread"
   }
 }
