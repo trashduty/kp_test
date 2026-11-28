@@ -7574,5 +7574,17 @@
   "North Texas Mean Green vs. Drake Bulldogs|North Texas Mean Green|moneyline": {
     "captured_at": "2026-11-28T20:08:48.839914+00:00",
     "edge_type": "moneyline"
+  },
+  "Houston Cougars vs. Queens University Royals|Queens University Royals|spread": {
+    "captured_at": "2026-11-28T21:07:34.777829+00:00",
+    "edge_type": "spread"
+  },
+  "Houston Cougars vs. Queens University Royals|over": {
+    "captured_at": "2026-11-28T21:07:34.777866+00:00",
+    "edge_type": "over"
+  },
+  "Merrimack Warriors vs. Colgate Raiders|over": {
+    "captured_at": "2026-11-28T21:07:34.778163+00:00",
+    "edge_type": "over"
   }
 }
