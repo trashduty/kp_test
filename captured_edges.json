@@ -7550,5 +7550,29 @@
   "San Diego St Aztecs vs. Texas Tech Red Raiders|under": {
     "captured_at": "2026-11-28T05:09:00.599782+00:00",
     "edge_type": "under"
+  },
+  "UIC Flames vs. Canisius Golden Griffins|Canisius Golden Griffins|spread": {
+    "captured_at": "2026-11-28T20:08:48.836751+00:00",
+    "edge_type": "spread"
+  },
+  "New Mexico Lobos vs. Utah State Aggies|Utah State Aggies|moneyline": {
+    "captured_at": "2026-11-28T20:08:48.837796+00:00",
+    "edge_type": "moneyline"
+  },
+  "Wyoming Cowboys vs. Eastern Washington Eagles|Eastern Washington Eagles|spread": {
+    "captured_at": "2026-11-28T20:08:48.838370+00:00",
+    "edge_type": "spread"
+  },
+  "East Tennessee St Buccaneers vs. Morehead St Eagles|Morehead St Eagles|spread": {
+    "captured_at": "2026-11-28T20:08:48.838851+00:00",
+    "edge_type": "spread"
+  },
+  "Stanford Cardinal vs. Portland Pilots|Portland Pilots|spread": {
+    "captured_at": "2026-11-28T20:08:48.839360+00:00",
+    "edge_type": "spread"
+  },
+  "North Texas Mean Green vs. Drake Bulldogs|North Texas Mean Green|moneyline": {
+    "captured_at": "2026-11-28T20:08:48.839914+00:00",
+    "edge_type": "moneyline"
   }
 }
