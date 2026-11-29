@@ -7590,5 +7590,21 @@
   "North Texas Mean Green vs. Drake Bulldogs|North Texas Mean Green|spread": {
     "captured_at": "2026-11-28T23:07:45.326340+00:00",
     "edge_type": "spread"
+  },
+  "Lafayette Leopards vs. Le Moyne Dolphins|Lafayette Leopards|moneyline": {
+    "captured_at": "2026-11-29T00:27:01.753561+00:00",
+    "edge_type": "moneyline"
+  },
+  "Florida St Seminoles vs. West Florida Argonauts|West Florida Argonauts|spread": {
+    "captured_at": "2026-11-29T00:27:01.753812+00:00",
+    "edge_type": "spread"
+  },
+  "Ohio State Buckeyes vs. Lipscomb Bisons|Lipscomb Bisons|spread": {
+    "captured_at": "2026-11-29T00:27:01.754975+00:00",
+    "edge_type": "spread"
+  },
+  "Grand Canyon Antelopes vs. Incarnate Word Cardinals|Incarnate Word Cardinals|spread": {
+    "captured_at": "2026-11-29T00:27:01.755197+00:00",
+    "edge_type": "spread"
   }
 }
