@@ -7622,5 +7622,9 @@
   "Arizona St Sun Devils vs. Montana Grizzlies|Montana Grizzlies|spread": {
     "captured_at": "2026-11-29T18:10:45.566756+00:00",
     "edge_type": "spread"
+  },
+  "Kennesaw St Owls vs. Florida A&M Rattlers|Florida A&M Rattlers|spread": {
+    "captured_at": "2026-11-29T22:08:39.807397+00:00",
+    "edge_type": "spread"
   }
 }
