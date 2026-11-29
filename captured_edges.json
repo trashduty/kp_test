@@ -7606,5 +7606,21 @@
   "Grand Canyon Antelopes vs. Incarnate Word Cardinals|Incarnate Word Cardinals|spread": {
     "captured_at": "2026-11-29T00:27:01.755197+00:00",
     "edge_type": "spread"
+  },
+  "UConn Huskies vs. Rider Broncs|Rider Broncs|spread": {
+    "captured_at": "2026-11-29T18:10:45.566277+00:00",
+    "edge_type": "spread"
+  },
+  "Wichita St Shockers vs. SE Missouri St Redhawks|Wichita St Shockers|spread": {
+    "captured_at": "2026-11-29T18:10:45.566396+00:00",
+    "edge_type": "spread"
+  },
+  "South Dakota Coyotes vs. Montana St Bobcats|Montana St Bobcats|moneyline": {
+    "captured_at": "2026-11-29T18:10:45.566469+00:00",
+    "edge_type": "moneyline"
+  },
+  "Arizona St Sun Devils vs. Montana Grizzlies|Montana Grizzlies|spread": {
+    "captured_at": "2026-11-29T18:10:45.566756+00:00",
+    "edge_type": "spread"
   }
 }
