@@ -7678,5 +7678,9 @@
   "Saint Mary's Gaels vs. Hofstra Pride|Hofstra Pride|spread": {
     "captured_at": "2026-11-30T21:08:52.939282+00:00",
     "edge_type": "spread"
+  },
+  "La Salle Explorers vs. Wofford Terriers|over": {
+    "captured_at": "2026-11-30T22:10:29.379621+00:00",
+    "edge_type": "over"
   }
 }
