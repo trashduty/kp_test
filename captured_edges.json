@@ -7638,5 +7638,17 @@
   "Louisville Cardinals vs. Texas Longhorns|Louisville Cardinals|moneyline": {
     "captured_at": "2026-11-30T18:12:34.777053+00:00",
     "edge_type": "moneyline"
+  },
+  "Tennessee Volunteers vs. Florida St Seminoles|Tennessee Volunteers|spread": {
+    "captured_at": "2026-11-30T20:09:47.278804+00:00",
+    "edge_type": "spread"
+  },
+  "Northwestern Wildcats vs. Wisconsin Badgers|Northwestern Wildcats|spread": {
+    "captured_at": "2026-11-30T20:09:47.279669+00:00",
+    "edge_type": "spread"
+  },
+  "UCLA Bruins vs. Oregon Ducks|Oregon Ducks|spread": {
+    "captured_at": "2026-11-30T20:09:47.279994+00:00",
+    "edge_type": "spread"
   }
 }
