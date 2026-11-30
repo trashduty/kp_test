@@ -7650,5 +7650,33 @@
   "UCLA Bruins vs. Oregon Ducks|Oregon Ducks|spread": {
     "captured_at": "2026-11-30T20:09:47.279994+00:00",
     "edge_type": "spread"
+  },
+  "St. John's Red Storm vs. Columbia Lions|Columbia Lions|spread": {
+    "captured_at": "2026-11-30T21:08:52.934751+00:00",
+    "edge_type": "spread"
+  },
+  "Tennessee Volunteers vs. Florida St Seminoles|Tennessee Volunteers|moneyline": {
+    "captured_at": "2026-11-30T21:08:52.936035+00:00",
+    "edge_type": "moneyline"
+  },
+  "Jacksonville St Gamecocks vs. Arkansas-Little Rock Trojans|over": {
+    "captured_at": "2026-11-30T21:08:52.936239+00:00",
+    "edge_type": "over"
+  },
+  "DePaul Blue Demons vs. North Alabama Lions|North Alabama Lions|spread": {
+    "captured_at": "2026-11-30T21:08:52.937384+00:00",
+    "edge_type": "spread"
+  },
+  "Abilene Christian Wildcats vs. Pepperdine Waves|Abilene Christian Wildcats|spread": {
+    "captured_at": "2026-11-30T21:08:52.937575+00:00",
+    "edge_type": "spread"
+  },
+  "Air Force Falcons vs. Denver Pioneers|under": {
+    "captured_at": "2026-11-30T21:08:52.938085+00:00",
+    "edge_type": "under"
+  },
+  "Saint Mary's Gaels vs. Hofstra Pride|Hofstra Pride|spread": {
+    "captured_at": "2026-11-30T21:08:52.939282+00:00",
+    "edge_type": "spread"
   }
 }
