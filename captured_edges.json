@@ -7730,5 +7730,57 @@
   "SMU Mustangs vs. Stephen F. Austin Lumberjacks|Stephen F. Austin Lumberjacks|spread": {
     "captured_at": "2026-12-01T04:15:07.328407+00:00",
     "edge_type": "spread"
+  },
+  "Cincinnati Bearcats vs. Monmouth Hawks|Monmouth Hawks|spread": {
+    "captured_at": "2026-12-01T21:11:45.226171+00:00",
+    "edge_type": "spread"
+  },
+  "Akron Zips vs. Ball State Cardinals|Ball State Cardinals|spread": {
+    "captured_at": "2026-12-01T21:11:45.226372+00:00",
+    "edge_type": "spread"
+  },
+  "Eastern Kentucky Colonels vs. Tenn-Martin Skyhawks|under": {
+    "captured_at": "2026-12-01T21:11:45.226783+00:00",
+    "edge_type": "under"
+  },
+  "Indiana St Sycamores vs. SIU-Edwardsville Cougars|Indiana St Sycamores|moneyline": {
+    "captured_at": "2026-12-01T21:11:45.226897+00:00",
+    "edge_type": "moneyline"
+  },
+  "Eastern Kentucky Colonels vs. Tenn-Martin Skyhawks|Eastern Kentucky Colonels|spread": {
+    "captured_at": "2026-12-01T21:11:45.227100+00:00",
+    "edge_type": "spread"
+  },
+  "Davidson Wildcats vs. Dartmouth Big Green|Davidson Wildcats|spread": {
+    "captured_at": "2026-12-01T21:11:45.227226+00:00",
+    "edge_type": "spread"
+  },
+  "Oakland Golden Grizzlies vs. Northern Kentucky Norse|Northern Kentucky Norse|spread": {
+    "captured_at": "2026-12-01T21:11:45.227484+00:00",
+    "edge_type": "spread"
+  },
+  "Manhattan Jaspers vs. Saint Peter's Peacocks|Manhattan Jaspers|moneyline": {
+    "captured_at": "2026-12-01T21:11:45.227745+00:00",
+    "edge_type": "moneyline"
+  },
+  "Fort Wayne Mastodons vs. Detroit Mercy Titans|Detroit Mercy Titans|spread": {
+    "captured_at": "2026-12-01T21:11:45.228163+00:00",
+    "edge_type": "spread"
+  },
+  "Fort Wayne Mastodons vs. Detroit Mercy Titans|over": {
+    "captured_at": "2026-12-01T21:11:45.228206+00:00",
+    "edge_type": "over"
+  },
+  "Ohio Bobcats vs. Toledo Rockets|Toledo Rockets|spread": {
+    "captured_at": "2026-12-01T21:11:45.228393+00:00",
+    "edge_type": "spread"
+  },
+  "Marshall Thundering Herd vs. UNC Wilmington Seahawks|Marshall Thundering Herd|moneyline": {
+    "captured_at": "2026-12-01T21:11:45.228580+00:00",
+    "edge_type": "moneyline"
+  },
+  "Santa Clara Broncos vs. Fresno St Bulldogs|over": {
+    "captured_at": "2026-12-01T21:11:45.230344+00:00",
+    "edge_type": "over"
   }
 }
