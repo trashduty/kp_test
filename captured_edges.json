@@ -7706,5 +7706,21 @@
   "Kansas Jayhawks vs. Northern Iowa Panthers|Northern Iowa Panthers|spread": {
     "captured_at": "2026-12-01T01:23:40.960066+00:00",
     "edge_type": "spread"
+  },
+  "UCF Knights vs. Jacksonville Dolphins|Jacksonville Dolphins|spread": {
+    "captured_at": "2026-12-01T03:15:37.282335+00:00",
+    "edge_type": "spread"
+  },
+  "Chattanooga Mocs vs. Alabama A&M Bulldogs|Alabama A&M Bulldogs|spread": {
+    "captured_at": "2026-12-01T03:15:37.283520+00:00",
+    "edge_type": "spread"
+  },
+  "Seattle Redhawks vs. Norfolk St Spartans|Norfolk St Spartans|spread": {
+    "captured_at": "2026-12-01T03:15:37.287401+00:00",
+    "edge_type": "spread"
+  },
+  "Seattle Redhawks vs. Norfolk St Spartans|over": {
+    "captured_at": "2026-12-01T03:15:37.287482+00:00",
+    "edge_type": "over"
   }
 }
