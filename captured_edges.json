@@ -7810,5 +7810,9 @@
   "Army Knights vs. UMBC Retrievers|over": {
     "captured_at": "2026-12-01T22:12:02.809620+00:00",
     "edge_type": "over"
+  },
+  "Marshall Thundering Herd vs. UNC Wilmington Seahawks|Marshall Thundering Herd|spread": {
+    "captured_at": "2026-12-01T23:11:14.731312+00:00",
+    "edge_type": "spread"
   }
 }
