@@ -7782,5 +7782,33 @@
   "Santa Clara Broncos vs. Fresno St Bulldogs|over": {
     "captured_at": "2026-12-01T21:11:45.230344+00:00",
     "edge_type": "over"
+  },
+  "Manhattan Jaspers vs. Saint Peter's Peacocks|Manhattan Jaspers|spread": {
+    "captured_at": "2026-12-01T22:12:02.808295+00:00",
+    "edge_type": "spread"
+  },
+  "UAB Blazers vs. Samford Bulldogs|UAB Blazers|moneyline": {
+    "captured_at": "2026-12-01T22:12:02.808688+00:00",
+    "edge_type": "moneyline"
+  },
+  "Houston Cougars vs. Central Arkansas Bears|Central Arkansas Bears|spread": {
+    "captured_at": "2026-12-01T22:12:02.808821+00:00",
+    "edge_type": "spread"
+  },
+  "Utah Utes vs. California Golden Bears|California Golden Bears|moneyline": {
+    "captured_at": "2026-12-01T22:12:02.809133+00:00",
+    "edge_type": "moneyline"
+  },
+  "San Francisco Dons vs. UNLV Rebels|UNLV Rebels|spread": {
+    "captured_at": "2026-12-01T22:12:02.809503+00:00",
+    "edge_type": "spread"
+  },
+  "San Francisco Dons vs. UNLV Rebels|UNLV Rebels|moneyline": {
+    "captured_at": "2026-12-01T22:12:02.809522+00:00",
+    "edge_type": "moneyline"
+  },
+  "Army Knights vs. UMBC Retrievers|over": {
+    "captured_at": "2026-12-01T22:12:02.809620+00:00",
+    "edge_type": "over"
   }
 }
