@@ -7722,5 +7722,13 @@
   "Seattle Redhawks vs. Norfolk St Spartans|over": {
     "captured_at": "2026-12-01T03:15:37.287482+00:00",
     "edge_type": "over"
+  },
+  "Iowa State Cyclones vs. Alcorn St Braves|Alcorn St Braves|spread": {
+    "captured_at": "2026-12-01T04:15:07.328181+00:00",
+    "edge_type": "spread"
+  },
+  "SMU Mustangs vs. Stephen F. Austin Lumberjacks|Stephen F. Austin Lumberjacks|spread": {
+    "captured_at": "2026-12-01T04:15:07.328407+00:00",
+    "edge_type": "spread"
   }
 }
