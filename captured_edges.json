@@ -7686,5 +7686,25 @@
   "West Virginia Mountaineers vs. Mercyhurst Lakers|Mercyhurst Lakers|spread": {
     "captured_at": "2026-12-01T00:35:17.615756+00:00",
     "edge_type": "spread"
+  },
+  "Michigan Wolverines vs. Miss Valley St Delta Devils|Miss Valley St Delta Devils|spread": {
+    "captured_at": "2026-12-01T01:23:40.958477+00:00",
+    "edge_type": "spread"
+  },
+  "Providence Friars vs. Stonehill Skyhawks|Stonehill Skyhawks|spread": {
+    "captured_at": "2026-12-01T01:23:40.959284+00:00",
+    "edge_type": "spread"
+  },
+  "Providence Friars vs. Stonehill Skyhawks|under": {
+    "captured_at": "2026-12-01T01:23:40.959313+00:00",
+    "edge_type": "under"
+  },
+  "Marquette Golden Eagles vs. Wagner Seahawks|Wagner Seahawks|spread": {
+    "captured_at": "2026-12-01T01:23:40.959581+00:00",
+    "edge_type": "spread"
+  },
+  "Kansas Jayhawks vs. Northern Iowa Panthers|Northern Iowa Panthers|spread": {
+    "captured_at": "2026-12-01T01:23:40.960066+00:00",
+    "edge_type": "spread"
   }
 }
