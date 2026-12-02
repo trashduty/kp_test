@@ -7890,5 +7890,21 @@
   "Delaware Blue Hens vs. Bucknell Bison|Delaware Blue Hens|moneyline": {
     "captured_at": "2026-12-02T04:14:48.547257+00:00",
     "edge_type": "moneyline"
+  },
+  "North Dakota St Bison vs. UC Davis Aggies|over": {
+    "captured_at": "2026-12-02T21:14:25.857806+00:00",
+    "edge_type": "over"
+  },
+  "Milwaukee Panthers vs. Wright St Raiders|Wright St Raiders|moneyline": {
+    "captured_at": "2026-12-02T21:14:25.858014+00:00",
+    "edge_type": "moneyline"
+  },
+  "Utah Tech Trailblazers vs. Weber State Wildcats|Utah Tech Trailblazers|spread": {
+    "captured_at": "2026-12-02T21:14:25.858063+00:00",
+    "edge_type": "spread"
+  },
+  "Portland St Vikings vs. Eastern Washington Eagles|Eastern Washington Eagles|spread": {
+    "captured_at": "2026-12-02T21:14:25.858336+00:00",
+    "edge_type": "spread"
   }
 }
