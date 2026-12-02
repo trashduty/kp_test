@@ -7862,5 +7862,25 @@
   "Saint Louis Billikens vs. Arkansas-Pine Bluff Golden Lions|Arkansas-Pine Bluff Golden Lions|spread": {
     "captured_at": "2026-12-02T01:21:13.299826+00:00",
     "edge_type": "spread"
+  },
+  "New Hampshire Wildcats vs. Harvard Crimson|New Hampshire Wildcats|spread": {
+    "captured_at": "2026-12-02T02:17:35.150421+00:00",
+    "edge_type": "spread"
+  },
+  "Queens University Royals vs. Coastal Carolina Chanticleers|Queens University Royals|moneyline": {
+    "captured_at": "2026-12-02T02:17:35.151027+00:00",
+    "edge_type": "moneyline"
+  },
+  "Longwood Lancers vs. Campbell Fighting Camels|Longwood Lancers|spread": {
+    "captured_at": "2026-12-02T02:17:35.151438+00:00",
+    "edge_type": "spread"
+  },
+  "NJIT Highlanders vs. Navy Midshipmen|Navy Midshipmen|moneyline": {
+    "captured_at": "2026-12-02T02:17:35.152050+00:00",
+    "edge_type": "moneyline"
+  },
+  "LIU Sharks vs. Cornell Big Red|Cornell Big Red|moneyline": {
+    "captured_at": "2026-12-02T02:17:35.152804+00:00",
+    "edge_type": "moneyline"
   }
 }
