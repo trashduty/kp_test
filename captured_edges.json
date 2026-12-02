@@ -7906,5 +7906,9 @@
   "Portland St Vikings vs. Eastern Washington Eagles|Eastern Washington Eagles|spread": {
     "captured_at": "2026-12-02T21:14:25.858336+00:00",
     "edge_type": "spread"
+  },
+  "North Dakota St Bison vs. UC Davis Aggies|UC Davis Aggies|spread": {
+    "captured_at": "2026-12-02T22:11:56.326224+00:00",
+    "edge_type": "spread"
   }
 }
