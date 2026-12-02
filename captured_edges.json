@@ -7910,5 +7910,17 @@
   "North Dakota St Bison vs. UC Davis Aggies|UC Davis Aggies|spread": {
     "captured_at": "2026-12-02T22:11:56.326224+00:00",
     "edge_type": "spread"
+  },
+  "Indiana Hoosiers vs. Western Illinois Leathernecks|Western Illinois Leathernecks|spread": {
+    "captured_at": "2026-12-02T23:12:06.091802+00:00",
+    "edge_type": "spread"
+  },
+  "Arkansas St Red Wolves vs. Missouri St Bears|Missouri St Bears|spread": {
+    "captured_at": "2026-12-02T23:12:06.092360+00:00",
+    "edge_type": "spread"
+  },
+  "CSU Northridge Matadors vs. Cal Poly Mustangs|Cal Poly Mustangs|spread": {
+    "captured_at": "2026-12-02T23:12:06.094018+00:00",
+    "edge_type": "spread"
   }
 }
