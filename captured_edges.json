@@ -7882,5 +7882,9 @@
   "LIU Sharks vs. Cornell Big Red|Cornell Big Red|moneyline": {
     "captured_at": "2026-12-02T02:17:35.152804+00:00",
     "edge_type": "moneyline"
+  },
+  "Lamar Cardinals vs. UL Monroe Warhawks|under": {
+    "captured_at": "2026-12-02T03:14:54.507212+00:00",
+    "edge_type": "under"
   }
 }
