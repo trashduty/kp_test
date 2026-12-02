@@ -7814,5 +7814,17 @@
   "Marshall Thundering Herd vs. UNC Wilmington Seahawks|Marshall Thundering Herd|spread": {
     "captured_at": "2026-12-01T23:11:14.731312+00:00",
     "edge_type": "spread"
+  },
+  "Texas State Bobcats vs. Louisiana Tech Bulldogs|Texas State Bobcats|spread": {
+    "captured_at": "2026-12-02T00:30:54.272352+00:00",
+    "edge_type": "spread"
+  },
+  "Southern Miss Golden Eagles vs. Tulane Green Wave|over": {
+    "captured_at": "2026-12-02T00:30:54.272859+00:00",
+    "edge_type": "over"
+  },
+  "Utah Utes vs. California Golden Bears|California Golden Bears|spread": {
+    "captured_at": "2026-12-02T00:30:54.273061+00:00",
+    "edge_type": "spread"
   }
 }
