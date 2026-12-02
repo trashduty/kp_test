@@ -7886,5 +7886,9 @@
   "Lamar Cardinals vs. UL Monroe Warhawks|under": {
     "captured_at": "2026-12-02T03:14:54.507212+00:00",
     "edge_type": "under"
+  },
+  "Delaware Blue Hens vs. Bucknell Bison|Delaware Blue Hens|moneyline": {
+    "captured_at": "2026-12-02T04:14:48.547257+00:00",
+    "edge_type": "moneyline"
   }
 }
