@@ -7826,5 +7826,41 @@
   "Utah Utes vs. California Golden Bears|California Golden Bears|spread": {
     "captured_at": "2026-12-02T00:30:54.273061+00:00",
     "edge_type": "spread"
+  },
+  "Georgetown Hoyas vs. UMass Lowell River Hawks|UMass Lowell River Hawks|spread": {
+    "captured_at": "2026-12-02T01:21:13.297180+00:00",
+    "edge_type": "spread"
+  },
+  "Stony Brook Seawolves vs. Maryland-Eastern Shore Hawks|Maryland-Eastern Shore Hawks|spread": {
+    "captured_at": "2026-12-02T01:21:13.297355+00:00",
+    "edge_type": "spread"
+  },
+  "Queens University Royals vs. Coastal Carolina Chanticleers|Queens University Royals|spread": {
+    "captured_at": "2026-12-02T01:21:13.297563+00:00",
+    "edge_type": "spread"
+  },
+  "Northeastern Huskies vs. Holy Cross Crusaders|Holy Cross Crusaders|spread": {
+    "captured_at": "2026-12-02T01:21:13.298263+00:00",
+    "edge_type": "spread"
+  },
+  "Xavier Musketeers vs. Texas Southern Tigers|Texas Southern Tigers|spread": {
+    "captured_at": "2026-12-02T01:21:13.298384+00:00",
+    "edge_type": "spread"
+  },
+  "Dayton Flyers vs. Loyola (MD) Greyhounds|Loyola (MD) Greyhounds|spread": {
+    "captured_at": "2026-12-02T01:21:13.298618+00:00",
+    "edge_type": "spread"
+  },
+  "Maryland Terrapins vs. American Eagles|American Eagles|spread": {
+    "captured_at": "2026-12-02T01:21:13.299007+00:00",
+    "edge_type": "spread"
+  },
+  "Murray St Racers vs. Chicago St Cougars|Chicago St Cougars|spread": {
+    "captured_at": "2026-12-02T01:21:13.299742+00:00",
+    "edge_type": "spread"
+  },
+  "Saint Louis Billikens vs. Arkansas-Pine Bluff Golden Lions|Arkansas-Pine Bluff Golden Lions|spread": {
+    "captured_at": "2026-12-02T01:21:13.299826+00:00",
+    "edge_type": "spread"
   }
 }
