@@ -7942,5 +7942,13 @@
   "North Florida Ospreys vs. South Dakota Coyotes|North Florida Ospreys|moneyline": {
     "captured_at": "2026-12-03T02:18:28.345350+00:00",
     "edge_type": "moneyline"
+  },
+  "Vermont Catamounts vs. Princeton Tigers|Princeton Tigers|spread": {
+    "captured_at": "2026-12-03T03:14:50.701280+00:00",
+    "edge_type": "spread"
+  },
+  "Vermont Catamounts vs. Princeton Tigers|Princeton Tigers|moneyline": {
+    "captured_at": "2026-12-03T03:14:50.701329+00:00",
+    "edge_type": "moneyline"
   }
 }
