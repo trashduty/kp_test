@@ -7950,5 +7950,9 @@
   "Vermont Catamounts vs. Princeton Tigers|Princeton Tigers|moneyline": {
     "captured_at": "2026-12-03T03:14:50.701329+00:00",
     "edge_type": "moneyline"
+  },
+  "Nicholls St Colonels vs. UT Rio Grande Valley Vaqueros|Nicholls St Colonels|spread": {
+    "captured_at": "2026-12-03T05:12:34.094007+00:00",
+    "edge_type": "spread"
   }
 }
