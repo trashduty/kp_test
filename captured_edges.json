@@ -7926,5 +7926,21 @@
   "Utah Tech Trailblazers vs. Weber State Wildcats|Utah Tech Trailblazers|moneyline": {
     "captured_at": "2026-12-03T00:33:17.133577+00:00",
     "edge_type": "moneyline"
+  },
+  "VCU Rams vs. Coppin St Eagles|Coppin St Eagles|spread": {
+    "captured_at": "2026-12-03T02:18:28.345049+00:00",
+    "edge_type": "spread"
+  },
+  "North Florida Ospreys vs. South Dakota Coyotes|over": {
+    "captured_at": "2026-12-03T02:18:28.345256+00:00",
+    "edge_type": "over"
+  },
+  "North Florida Ospreys vs. South Dakota Coyotes|North Florida Ospreys|spread": {
+    "captured_at": "2026-12-03T02:18:28.345319+00:00",
+    "edge_type": "spread"
+  },
+  "North Florida Ospreys vs. South Dakota Coyotes|North Florida Ospreys|moneyline": {
+    "captured_at": "2026-12-03T02:18:28.345350+00:00",
+    "edge_type": "moneyline"
   }
 }
