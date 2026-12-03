@@ -7922,5 +7922,9 @@
   "CSU Northridge Matadors vs. Cal Poly Mustangs|Cal Poly Mustangs|spread": {
     "captured_at": "2026-12-02T23:12:06.094018+00:00",
     "edge_type": "spread"
+  },
+  "Utah Tech Trailblazers vs. Weber State Wildcats|Utah Tech Trailblazers|moneyline": {
+    "captured_at": "2026-12-03T00:33:17.133577+00:00",
+    "edge_type": "moneyline"
   }
 }
