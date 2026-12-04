@@ -8014,5 +8014,37 @@
   "BYU Cougars vs. Northwestern Wildcats|Northwestern Wildcats|spread": {
     "captured_at": "2026-12-04T22:07:43.466682+00:00",
     "edge_type": "spread"
+  },
+  "East Carolina Pirates vs. Radford Highlanders|Radford Highlanders|spread": {
+    "captured_at": "2026-12-04T23:08:26.529890+00:00",
+    "edge_type": "spread"
+  },
+  "Pennsylvania Quakers vs. Temple Owls|over": {
+    "captured_at": "2026-12-04T23:08:26.532288+00:00",
+    "edge_type": "over"
+  },
+  "Austin Peay Governors vs. Kennesaw St Owls|under": {
+    "captured_at": "2026-12-04T23:08:26.532765+00:00",
+    "edge_type": "under"
+  },
+  "Duquesne Dukes vs. UMKC Kangaroos|UMKC Kangaroos|spread": {
+    "captured_at": "2026-12-04T23:08:26.533444+00:00",
+    "edge_type": "spread"
+  },
+  "Saint Joseph's Hawks vs. Villanova Wildcats|Saint Joseph's Hawks|spread": {
+    "captured_at": "2026-12-04T23:08:26.533624+00:00",
+    "edge_type": "spread"
+  },
+  "Northern Arizona Lumberjacks vs. Montana St Bobcats|Northern Arizona Lumberjacks|spread": {
+    "captured_at": "2026-12-04T23:08:26.533793+00:00",
+    "edge_type": "spread"
+  },
+  "Southern Utah Thunderbirds vs. Weber State Wildcats|Southern Utah Thunderbirds|spread": {
+    "captured_at": "2026-12-04T23:08:26.534072+00:00",
+    "edge_type": "spread"
+  },
+  "Southern Utah Thunderbirds vs. Weber State Wildcats|Southern Utah Thunderbirds|moneyline": {
+    "captured_at": "2026-12-04T23:08:26.534101+00:00",
+    "edge_type": "moneyline"
   }
 }
