@@ -7978,5 +7978,9 @@
   "Utah Utes vs. Washington Huskies|Washington Huskies|spread": {
     "captured_at": "2026-12-04T16:10:23.822775+00:00",
     "edge_type": "spread"
+  },
+  "Utah Utes vs. Washington Huskies|under": {
+    "captured_at": "2026-12-04T19:07:35.894841+00:00",
+    "edge_type": "under"
   }
 }
