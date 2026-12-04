@@ -7990,5 +7990,29 @@
   "LSU Tigers vs. Hofstra Pride|Hofstra Pride|spread": {
     "captured_at": "2026-12-04T21:08:48.333458+00:00",
     "edge_type": "spread"
+  },
+  "Delaware Blue Hens vs. Yale Bulldogs|Delaware Blue Hens|spread": {
+    "captured_at": "2026-12-04T22:07:43.463260+00:00",
+    "edge_type": "spread"
+  },
+  "Delaware Blue Hens vs. Yale Bulldogs|Delaware Blue Hens|moneyline": {
+    "captured_at": "2026-12-04T22:07:43.463308+00:00",
+    "edge_type": "moneyline"
+  },
+  "Lindenwood Lions vs. Omaha Mavericks|Lindenwood Lions|moneyline": {
+    "captured_at": "2026-12-04T22:07:43.463854+00:00",
+    "edge_type": "moneyline"
+  },
+  "Drexel Dragons vs. La Salle Explorers|La Salle Explorers|moneyline": {
+    "captured_at": "2026-12-04T22:07:43.463958+00:00",
+    "edge_type": "moneyline"
+  },
+  "New Mexico Lobos vs. New Mexico St Aggies|New Mexico St Aggies|spread": {
+    "captured_at": "2026-12-04T22:07:43.464946+00:00",
+    "edge_type": "spread"
+  },
+  "BYU Cougars vs. Northwestern Wildcats|Northwestern Wildcats|spread": {
+    "captured_at": "2026-12-04T22:07:43.466682+00:00",
+    "edge_type": "spread"
   }
 }
