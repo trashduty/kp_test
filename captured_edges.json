@@ -7982,5 +7982,13 @@
   "Utah Utes vs. Washington Huskies|under": {
     "captured_at": "2026-12-04T19:07:35.894841+00:00",
     "edge_type": "under"
+  },
+  "Kentucky Wildcats vs. Appalachian St Mountaineers|Appalachian St Mountaineers|spread": {
+    "captured_at": "2026-12-04T21:08:48.332927+00:00",
+    "edge_type": "spread"
+  },
+  "LSU Tigers vs. Hofstra Pride|Hofstra Pride|spread": {
+    "captured_at": "2026-12-04T21:08:48.333458+00:00",
+    "edge_type": "spread"
   }
 }
