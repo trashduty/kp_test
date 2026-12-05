@@ -8066,5 +8066,13 @@
   "Utah Tech Trailblazers vs. Idaho State Bengals|Utah Tech Trailblazers|moneyline": {
     "captured_at": "2026-12-05T00:23:38.008838+00:00",
     "edge_type": "moneyline"
+  },
+  "Drexel Dragons vs. La Salle Explorers|La Salle Explorers|spread": {
+    "captured_at": "2026-12-05T01:09:41.311129+00:00",
+    "edge_type": "spread"
+  },
+  "Miami Hurricanes vs. Stetson Hatters|Stetson Hatters|spread": {
+    "captured_at": "2026-12-05T01:09:41.313669+00:00",
+    "edge_type": "spread"
   }
 }
