@@ -8074,5 +8074,45 @@
   "Miami Hurricanes vs. Stetson Hatters|Stetson Hatters|spread": {
     "captured_at": "2026-12-05T01:09:41.313669+00:00",
     "edge_type": "spread"
+  },
+  "Fresno St Bulldogs vs. Southern Jaguars|Fresno St Bulldogs|spread": {
+    "captured_at": "2026-12-05T02:12:47.994093+00:00",
+    "edge_type": "spread"
+  },
+  "Boston Univ. Terriers vs. New Hampshire Wildcats|New Hampshire Wildcats|spread": {
+    "captured_at": "2026-12-05T02:12:47.995561+00:00",
+    "edge_type": "spread"
+  },
+  "New Orleans Privateers vs. UT Rio Grande Valley Vaqueros|New Orleans Privateers|spread": {
+    "captured_at": "2026-12-05T02:12:47.996306+00:00",
+    "edge_type": "spread"
+  },
+  "Florida A&M Rattlers vs. Tennessee St Tigers|Florida A&M Rattlers|spread": {
+    "captured_at": "2026-12-05T02:12:47.996452+00:00",
+    "edge_type": "spread"
+  },
+  "Abilene Christian Wildcats vs. South Dakota St Jackrabbits|over": {
+    "captured_at": "2026-12-05T02:12:47.996718+00:00",
+    "edge_type": "over"
+  },
+  "Boston College Eagles vs. UMass Lowell River Hawks|UMass Lowell River Hawks|spread": {
+    "captured_at": "2026-12-05T02:12:47.996875+00:00",
+    "edge_type": "spread"
+  },
+  "Boston College Eagles vs. UMass Lowell River Hawks|over": {
+    "captured_at": "2026-12-05T02:12:47.996904+00:00",
+    "edge_type": "over"
+  },
+  "Lamar Cardinals vs. Northwestern St Demons|under": {
+    "captured_at": "2026-12-05T02:12:47.997318+00:00",
+    "edge_type": "under"
+  },
+  "Lamar Cardinals vs. Northwestern St Demons|Northwestern St Demons|spread": {
+    "captured_at": "2026-12-05T02:12:47.997377+00:00",
+    "edge_type": "spread"
+  },
+  "Howard Bison vs. Hampton Pirates|Howard Bison|moneyline": {
+    "captured_at": "2026-12-05T02:12:47.997932+00:00",
+    "edge_type": "moneyline"
   }
 }
