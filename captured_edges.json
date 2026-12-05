@@ -8122,5 +8122,9 @@
   "South Carolina St Bulldogs vs. Charleston Southern Buccaneers|Charleston Southern Buccaneers|moneyline": {
     "captured_at": "2026-12-05T04:10:34.024171+00:00",
     "edge_type": "moneyline"
+  },
+  "Massachusetts Minutemen vs. Wake Forest Demon Deacons|Massachusetts Minutemen|spread": {
+    "captured_at": "2026-12-05T18:09:54.231282+00:00",
+    "edge_type": "spread"
   }
 }
