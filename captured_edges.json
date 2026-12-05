@@ -8126,5 +8126,9 @@
   "Massachusetts Minutemen vs. Wake Forest Demon Deacons|Massachusetts Minutemen|spread": {
     "captured_at": "2026-12-05T18:09:54.231282+00:00",
     "edge_type": "spread"
+  },
+  "Canisius Golden Griffins vs. Mt. St. Mary's Mountaineers|over": {
+    "captured_at": "2026-12-05T19:07:04.750966+00:00",
+    "edge_type": "over"
   }
 }
