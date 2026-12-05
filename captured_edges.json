@@ -8178,5 +8178,17 @@
   "Missouri St Bears vs. Tulsa Golden Hurricane|Missouri St Bears|spread": {
     "captured_at": "2026-12-05T22:07:59.032657+00:00",
     "edge_type": "spread"
+  },
+  "North Texas Mean Green vs. Miss Valley St Delta Devils|Miss Valley St Delta Devils|spread": {
+    "captured_at": "2026-12-05T23:07:31.246946+00:00",
+    "edge_type": "spread"
+  },
+  "James Madison Dukes vs. Longwood Lancers|James Madison Dukes|spread": {
+    "captured_at": "2026-12-05T23:07:31.247401+00:00",
+    "edge_type": "spread"
+  },
+  "Florida Gators vs. Vermont Catamounts|Vermont Catamounts|spread": {
+    "captured_at": "2026-12-05T23:07:31.247950+00:00",
+    "edge_type": "spread"
   }
 }
