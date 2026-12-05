@@ -8046,5 +8046,25 @@
   "Southern Utah Thunderbirds vs. Weber State Wildcats|Southern Utah Thunderbirds|moneyline": {
     "captured_at": "2026-12-04T23:08:26.534101+00:00",
     "edge_type": "moneyline"
+  },
+  "Maine Black Bears vs. Stony Brook Seawolves|Maine Black Bears|spread": {
+    "captured_at": "2026-12-05T00:23:38.002706+00:00",
+    "edge_type": "spread"
+  },
+  "North Carolina Central Eagles vs. South Carolina Upstate Spartans|North Carolina Central Eagles|moneyline": {
+    "captured_at": "2026-12-05T00:23:38.004617+00:00",
+    "edge_type": "moneyline"
+  },
+  "Maryland-Eastern Shore Hawks vs. North Carolina A&T Aggies|North Carolina A&T Aggies|spread": {
+    "captured_at": "2026-12-05T00:23:38.004950+00:00",
+    "edge_type": "spread"
+  },
+  "Maryland-Eastern Shore Hawks vs. North Carolina A&T Aggies|North Carolina A&T Aggies|moneyline": {
+    "captured_at": "2026-12-05T00:23:38.004989+00:00",
+    "edge_type": "moneyline"
+  },
+  "Utah Tech Trailblazers vs. Idaho State Bengals|Utah Tech Trailblazers|moneyline": {
+    "captured_at": "2026-12-05T00:23:38.008838+00:00",
+    "edge_type": "moneyline"
   }
 }
