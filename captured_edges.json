@@ -8138,5 +8138,45 @@
   "Washington St Cougars vs. North Dakota St Bison|under": {
     "captured_at": "2026-12-05T20:08:44.685035+00:00",
     "edge_type": "under"
+  },
+  "Merrimack Warriors vs. Fairfield Stags|Fairfield Stags|spread": {
+    "captured_at": "2026-12-05T22:07:59.030210+00:00",
+    "edge_type": "spread"
+  },
+  "Saint Peter's Peacocks vs. Sacred Heart Pioneers|over": {
+    "captured_at": "2026-12-05T22:07:59.030915+00:00",
+    "edge_type": "over"
+  },
+  "Niagara Purple Eagles vs. Rider Broncs|over": {
+    "captured_at": "2026-12-05T22:07:59.030979+00:00",
+    "edge_type": "over"
+  },
+  "Charleston Cougars vs. Davidson Wildcats|Davidson Wildcats|moneyline": {
+    "captured_at": "2026-12-05T22:07:59.031128+00:00",
+    "edge_type": "moneyline"
+  },
+  "Tulane Green Wave vs. Louisiana Ragin' Cajuns|Tulane Green Wave|moneyline": {
+    "captured_at": "2026-12-05T22:07:59.031313+00:00",
+    "edge_type": "moneyline"
+  },
+  "Arkansas St Red Wolves vs. Arkansas-Little Rock Trojans|under": {
+    "captured_at": "2026-12-05T22:07:59.031458+00:00",
+    "edge_type": "under"
+  },
+  "North Texas Mean Green vs. Miss Valley St Delta Devils|under": {
+    "captured_at": "2026-12-05T22:07:59.031830+00:00",
+    "edge_type": "under"
+  },
+  "Stanford Cardinal vs. Pacific Tigers|Pacific Tigers|spread": {
+    "captured_at": "2026-12-05T22:07:59.032181+00:00",
+    "edge_type": "spread"
+  },
+  "Texas A&M Aggies vs. Arkansas-Pine Bluff Golden Lions|Arkansas-Pine Bluff Golden Lions|spread": {
+    "captured_at": "2026-12-05T22:07:59.032298+00:00",
+    "edge_type": "spread"
+  },
+  "Missouri St Bears vs. Tulsa Golden Hurricane|Missouri St Bears|spread": {
+    "captured_at": "2026-12-05T22:07:59.032657+00:00",
+    "edge_type": "spread"
   }
 }
