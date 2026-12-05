@@ -8114,5 +8114,13 @@
   "Howard Bison vs. Hampton Pirates|Howard Bison|moneyline": {
     "captured_at": "2026-12-05T02:12:47.997932+00:00",
     "edge_type": "moneyline"
+  },
+  "South Carolina St Bulldogs vs. Charleston Southern Buccaneers|Charleston Southern Buccaneers|spread": {
+    "captured_at": "2026-12-05T04:10:34.024130+00:00",
+    "edge_type": "spread"
+  },
+  "South Carolina St Bulldogs vs. Charleston Southern Buccaneers|Charleston Southern Buccaneers|moneyline": {
+    "captured_at": "2026-12-05T04:10:34.024171+00:00",
+    "edge_type": "moneyline"
   }
 }
