@@ -8190,5 +8190,17 @@
   "Florida Gators vs. Vermont Catamounts|Vermont Catamounts|spread": {
     "captured_at": "2026-12-05T23:07:31.247950+00:00",
     "edge_type": "spread"
+  },
+  "Clemson Tigers vs. Le Moyne Dolphins|Le Moyne Dolphins|spread": {
+    "captured_at": "2026-12-06T00:25:59.503486+00:00",
+    "edge_type": "spread"
+  },
+  "Central Connecticut St Blue Devils vs. Brown Bears|Central Connecticut St Blue Devils|spread": {
+    "captured_at": "2026-12-06T00:25:59.504050+00:00",
+    "edge_type": "spread"
+  },
+  "Auburn Tigers vs. Eastern Kentucky Colonels|Eastern Kentucky Colonels|spread": {
+    "captured_at": "2026-12-06T00:25:59.504148+00:00",
+    "edge_type": "spread"
   }
 }
