@@ -8266,5 +8266,17 @@
   "Bradley Braves vs. Green Bay Phoenix|Bradley Braves|moneyline": {
     "captured_at": "2026-12-07T20:08:50.383420+00:00",
     "edge_type": "moneyline"
+  },
+  "Montana Grizzlies vs. South Dakota Coyotes|Montana Grizzlies|moneyline": {
+    "captured_at": "2026-12-07T21:08:29.852973+00:00",
+    "edge_type": "moneyline"
+  },
+  "Idaho Vandals vs. North Dakota St Bison|Idaho Vandals|moneyline": {
+    "captured_at": "2026-12-07T21:08:29.853106+00:00",
+    "edge_type": "moneyline"
+  },
+  "Arizona St Sun Devils vs. Mercer Bears|Mercer Bears|spread": {
+    "captured_at": "2026-12-07T21:08:29.853488+00:00",
+    "edge_type": "spread"
   }
 }
