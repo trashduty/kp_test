@@ -8222,5 +8222,49 @@
   "Oklahoma Sooners vs. Alabama St Hornets|Alabama St Hornets|spread": {
     "captured_at": "2026-12-07T02:14:04.597359+00:00",
     "edge_type": "spread"
+  },
+  "UMKC Kangaroos vs. Denver Pioneers|over": {
+    "captured_at": "2026-12-07T20:08:50.382544+00:00",
+    "edge_type": "over"
+  },
+  "Minnesota Golden Gophers vs. Illinois Fighting Illini|Minnesota Golden Gophers|spread": {
+    "captured_at": "2026-12-07T20:08:50.382785+00:00",
+    "edge_type": "spread"
+  },
+  "Providence Friars vs. Fairfield Stags|Fairfield Stags|spread": {
+    "captured_at": "2026-12-07T20:08:50.382887+00:00",
+    "edge_type": "spread"
+  },
+  "Providence Friars vs. Fairfield Stags|under": {
+    "captured_at": "2026-12-07T20:08:50.382914+00:00",
+    "edge_type": "under"
+  },
+  "Monmouth Hawks vs. La Salle Explorers|Monmouth Hawks|spread": {
+    "captured_at": "2026-12-07T20:08:50.383007+00:00",
+    "edge_type": "spread"
+  },
+  "Monmouth Hawks vs. La Salle Explorers|Monmouth Hawks|moneyline": {
+    "captured_at": "2026-12-07T20:08:50.383028+00:00",
+    "edge_type": "moneyline"
+  },
+  "UAB Blazers vs. Belmont Bruins|Belmont Bruins|spread": {
+    "captured_at": "2026-12-07T20:08:50.383078+00:00",
+    "edge_type": "spread"
+  },
+  "Wake Forest Demon Deacons vs. Hampton Pirates|Hampton Pirates|spread": {
+    "captured_at": "2026-12-07T20:08:50.383183+00:00",
+    "edge_type": "spread"
+  },
+  "Texas Tech Red Raiders vs. Omaha Mavericks|Omaha Mavericks|spread": {
+    "captured_at": "2026-12-07T20:08:50.383256+00:00",
+    "edge_type": "spread"
+  },
+  "Bradley Braves vs. Green Bay Phoenix|Bradley Braves|spread": {
+    "captured_at": "2026-12-07T20:08:50.383399+00:00",
+    "edge_type": "spread"
+  },
+  "Bradley Braves vs. Green Bay Phoenix|Bradley Braves|moneyline": {
+    "captured_at": "2026-12-07T20:08:50.383420+00:00",
+    "edge_type": "moneyline"
   }
 }
