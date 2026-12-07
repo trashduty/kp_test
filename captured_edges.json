@@ -8202,5 +8202,25 @@
   "Auburn Tigers vs. Eastern Kentucky Colonels|Eastern Kentucky Colonels|spread": {
     "captured_at": "2026-12-06T00:25:59.504148+00:00",
     "edge_type": "spread"
+  },
+  "Coppin St Eagles vs. Mercyhurst Lakers|Coppin St Eagles|spread": {
+    "captured_at": "2026-12-07T02:14:04.595517+00:00",
+    "edge_type": "spread"
+  },
+  "Mississippi St Bulldogs vs. Alabama A&M Bulldogs|Alabama A&M Bulldogs|spread": {
+    "captured_at": "2026-12-07T02:14:04.595841+00:00",
+    "edge_type": "spread"
+  },
+  "Lafayette Leopards vs. Pennsylvania Quakers|Pennsylvania Quakers|moneyline": {
+    "captured_at": "2026-12-07T02:14:04.596413+00:00",
+    "edge_type": "moneyline"
+  },
+  "VCU Rams vs. North Carolina Central Eagles|North Carolina Central Eagles|spread": {
+    "captured_at": "2026-12-07T02:14:04.596595+00:00",
+    "edge_type": "spread"
+  },
+  "Oklahoma Sooners vs. Alabama St Hornets|Alabama St Hornets|spread": {
+    "captured_at": "2026-12-07T02:14:04.597359+00:00",
+    "edge_type": "spread"
   }
 }
