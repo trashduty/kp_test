@@ -8282,5 +8282,9 @@
   "Washington Huskies vs. Southern Utah Thunderbirds|Southern Utah Thunderbirds|spread": {
     "captured_at": "2026-12-07T23:09:04.992263+00:00",
     "edge_type": "spread"
+  },
+  "Montana Grizzlies vs. South Dakota Coyotes|Montana Grizzlies|spread": {
+    "captured_at": "2026-12-08T00:23:45.580038+00:00",
+    "edge_type": "spread"
   }
 }
