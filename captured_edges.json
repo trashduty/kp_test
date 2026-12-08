@@ -8286,5 +8286,49 @@
   "Montana Grizzlies vs. South Dakota Coyotes|Montana Grizzlies|spread": {
     "captured_at": "2026-12-08T00:23:45.580038+00:00",
     "edge_type": "spread"
+  },
+  "St. John's Red Storm vs. Wagner Seahawks|Wagner Seahawks|spread": {
+    "captured_at": "2026-12-08T02:13:27.301816+00:00",
+    "edge_type": "spread"
+  },
+  "East Tennessee St Buccaneers vs. Presbyterian Blue Hose|Presbyterian Blue Hose|spread": {
+    "captured_at": "2026-12-08T02:13:27.302053+00:00",
+    "edge_type": "spread"
+  },
+  "George Mason Patriots vs. Morgan St Bears|Morgan St Bears|spread": {
+    "captured_at": "2026-12-08T02:13:27.302144+00:00",
+    "edge_type": "spread"
+  },
+  "Notre Dame Fighting Irish vs. LIU Sharks|LIU Sharks|spread": {
+    "captured_at": "2026-12-08T02:13:27.302221+00:00",
+    "edge_type": "spread"
+  },
+  "Cornell Big Red vs. Albany Great Danes|Cornell Big Red|spread": {
+    "captured_at": "2026-12-08T02:13:27.302265+00:00",
+    "edge_type": "spread"
+  },
+  "UConn Huskies vs. Miss Valley St Delta Devils|Miss Valley St Delta Devils|spread": {
+    "captured_at": "2026-12-08T02:13:27.302463+00:00",
+    "edge_type": "spread"
+  },
+  "Virginia Cavaliers vs. Bethune-Cookman Wildcats|Bethune-Cookman Wildcats|spread": {
+    "captured_at": "2026-12-08T02:13:27.302598+00:00",
+    "edge_type": "spread"
+  },
+  "TCU Horned Frogs vs. Alabama St Hornets|Alabama St Hornets|spread": {
+    "captured_at": "2026-12-08T02:13:27.302936+00:00",
+    "edge_type": "spread"
+  },
+  "Texas Longhorns vs. Jackson St Tigers|Jackson St Tigers|spread": {
+    "captured_at": "2026-12-08T02:13:27.302979+00:00",
+    "edge_type": "spread"
+  },
+  "Texas State Bobcats vs. UT Rio Grande Valley Vaqueros|Texas State Bobcats|spread": {
+    "captured_at": "2026-12-08T02:13:27.303120+00:00",
+    "edge_type": "spread"
+  },
+  "DePaul Blue Demons vs. Maine Black Bears|Maine Black Bears|spread": {
+    "captured_at": "2026-12-08T02:13:27.303326+00:00",
+    "edge_type": "spread"
   }
 }
