@@ -8338,5 +8338,65 @@
   "Delaware St Hornets vs. Binghamton Bearcats|over": {
     "captured_at": "2026-12-08T04:10:54.863915+00:00",
     "edge_type": "over"
+  },
+  "Pittsburgh Panthers vs. West Virginia Mountaineers|Pittsburgh Panthers|spread": {
+    "captured_at": "2026-12-08T20:09:32.149431+00:00",
+    "edge_type": "spread"
+  },
+  "Pittsburgh Panthers vs. West Virginia Mountaineers|Pittsburgh Panthers|moneyline": {
+    "captured_at": "2026-12-08T20:09:32.149468+00:00",
+    "edge_type": "moneyline"
+  },
+  "Rutgers Scarlet Knights vs. Michigan Wolverines|Rutgers Scarlet Knights|spread": {
+    "captured_at": "2026-12-08T20:09:32.149760+00:00",
+    "edge_type": "spread"
+  },
+  "Central Michigan Chippewas vs. Kent State Golden Flashes|Central Michigan Chippewas|spread": {
+    "captured_at": "2026-12-08T20:09:32.149996+00:00",
+    "edge_type": "spread"
+  },
+  "Xavier Musketeers vs. Fort Wayne Mastodons|Fort Wayne Mastodons|spread": {
+    "captured_at": "2026-12-08T20:09:32.150064+00:00",
+    "edge_type": "spread"
+  },
+  "North Carolina A&T Aggies vs. James Madison Dukes|James Madison Dukes|moneyline": {
+    "captured_at": "2026-12-08T20:09:32.150166+00:00",
+    "edge_type": "moneyline"
+  },
+  "Georgia Tech Yellow Jackets vs. The Citadel Bulldogs|The Citadel Bulldogs|spread": {
+    "captured_at": "2026-12-08T20:09:32.150570+00:00",
+    "edge_type": "spread"
+  },
+  "New Haven Chargers vs. NJIT Highlanders|New Haven Chargers|moneyline": {
+    "captured_at": "2026-12-08T20:09:32.150634+00:00",
+    "edge_type": "moneyline"
+  },
+  "Duquesne Dukes vs. Robert Morris Colonials|Robert Morris Colonials|spread": {
+    "captured_at": "2026-12-08T20:09:32.151164+00:00",
+    "edge_type": "spread"
+  },
+  "Maryland Terrapins vs. Michigan St Spartans|Michigan St Spartans|spread": {
+    "captured_at": "2026-12-08T20:09:32.151226+00:00",
+    "edge_type": "spread"
+  },
+  "Maryland Terrapins vs. Michigan St Spartans|Michigan St Spartans|moneyline": {
+    "captured_at": "2026-12-08T20:09:32.151254+00:00",
+    "edge_type": "moneyline"
+  },
+  "Utah Utes vs. Cal Baptist Lancers|Cal Baptist Lancers|spread": {
+    "captured_at": "2026-12-08T20:09:32.151386+00:00",
+    "edge_type": "spread"
+  },
+  "Boston College Eagles vs. Northeastern Huskies|Northeastern Huskies|spread": {
+    "captured_at": "2026-12-08T20:09:32.151457+00:00",
+    "edge_type": "spread"
+  },
+  "Fresno St Bulldogs vs. CSU Northridge Matadors|Fresno St Bulldogs|spread": {
+    "captured_at": "2026-12-08T20:09:32.151561+00:00",
+    "edge_type": "spread"
+  },
+  "Fresno St Bulldogs vs. CSU Northridge Matadors|Fresno St Bulldogs|moneyline": {
+    "captured_at": "2026-12-08T20:09:32.151589+00:00",
+    "edge_type": "moneyline"
   }
 }
