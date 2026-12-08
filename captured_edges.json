@@ -8334,5 +8334,9 @@
   "Manhattan Jaspers vs. Loyola (MD) Greyhounds|under": {
     "captured_at": "2026-12-08T03:11:02.719935+00:00",
     "edge_type": "under"
+  },
+  "Delaware St Hornets vs. Binghamton Bearcats|over": {
+    "captured_at": "2026-12-08T04:10:54.863915+00:00",
+    "edge_type": "over"
   }
 }
