@@ -8398,5 +8398,17 @@
   "Fresno St Bulldogs vs. CSU Northridge Matadors|Fresno St Bulldogs|moneyline": {
     "captured_at": "2026-12-08T20:09:32.151589+00:00",
     "edge_type": "moneyline"
+  },
+  "Georgetown Hoyas vs. Rider Broncs|Rider Broncs|spread": {
+    "captured_at": "2026-12-08T22:07:55.530449+00:00",
+    "edge_type": "spread"
+  },
+  "Saint Mary's Gaels vs. New Mexico St Aggies|New Mexico St Aggies|spread": {
+    "captured_at": "2026-12-08T22:07:55.532839+00:00",
+    "edge_type": "spread"
+  },
+  "BYU Cougars vs. Utah State Aggies|Utah State Aggies|spread": {
+    "captured_at": "2026-12-08T22:07:55.532933+00:00",
+    "edge_type": "spread"
   }
 }
