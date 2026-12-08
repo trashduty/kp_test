@@ -8330,5 +8330,9 @@
   "DePaul Blue Demons vs. Maine Black Bears|Maine Black Bears|spread": {
     "captured_at": "2026-12-08T02:13:27.303326+00:00",
     "edge_type": "spread"
+  },
+  "Manhattan Jaspers vs. Loyola (MD) Greyhounds|under": {
+    "captured_at": "2026-12-08T03:11:02.719935+00:00",
+    "edge_type": "under"
   }
 }
