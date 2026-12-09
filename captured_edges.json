@@ -8410,5 +8410,21 @@
   "BYU Cougars vs. Utah State Aggies|Utah State Aggies|spread": {
     "captured_at": "2026-12-08T22:07:55.532933+00:00",
     "edge_type": "spread"
+  },
+  "South Florida Bulls vs. Jacksonville Dolphins|Jacksonville Dolphins|spread": {
+    "captured_at": "2026-12-09T03:13:30.969888+00:00",
+    "edge_type": "spread"
+  },
+  "Marquette Golden Eagles vs. New Hampshire Wildcats|under": {
+    "captured_at": "2026-12-09T03:13:30.970157+00:00",
+    "edge_type": "under"
+  },
+  "Marquette Golden Eagles vs. New Hampshire Wildcats|New Hampshire Wildcats|spread": {
+    "captured_at": "2026-12-09T03:13:30.970218+00:00",
+    "edge_type": "spread"
+  },
+  "Murray St Racers vs. Arkansas-Pine Bluff Golden Lions|Arkansas-Pine Bluff Golden Lions|spread": {
+    "captured_at": "2026-12-09T03:13:30.970467+00:00",
+    "edge_type": "spread"
   }
 }
