@@ -8450,5 +8450,9 @@
   "Virginia Tech Hokies vs. Maryland-Eastern Shore Hawks|Maryland-Eastern Shore Hawks|spread": {
     "captured_at": "2026-12-10T01:15:59.248444+00:00",
     "edge_type": "spread"
+  },
+  "Virginia Tech Hokies vs. Maryland-Eastern Shore Hawks|over": {
+    "captured_at": "2026-12-10T03:13:41.059498+00:00",
+    "edge_type": "over"
   }
 }
