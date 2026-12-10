@@ -8434,5 +8434,21 @@
   "Howard Bison vs. Loyola (Chi) Ramblers|Howard Bison|spread": {
     "captured_at": "2026-12-09T18:12:02.328287+00:00",
     "edge_type": "spread"
+  },
+  "Coppin St Eagles vs. Mt. St. Mary's Mountaineers|Coppin St Eagles|spread": {
+    "captured_at": "2026-12-10T01:15:59.247864+00:00",
+    "edge_type": "spread"
+  },
+  "Coppin St Eagles vs. Mt. St. Mary's Mountaineers|Coppin St Eagles|moneyline": {
+    "captured_at": "2026-12-10T01:15:59.247915+00:00",
+    "edge_type": "moneyline"
+  },
+  "Merrimack Warriors vs. Vermont Catamounts|Merrimack Warriors|moneyline": {
+    "captured_at": "2026-12-10T01:15:59.248326+00:00",
+    "edge_type": "moneyline"
+  },
+  "Virginia Tech Hokies vs. Maryland-Eastern Shore Hawks|Maryland-Eastern Shore Hawks|spread": {
+    "captured_at": "2026-12-10T01:15:59.248444+00:00",
+    "edge_type": "spread"
   }
 }
