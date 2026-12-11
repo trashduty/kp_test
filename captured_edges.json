@@ -8462,5 +8462,9 @@
   "Drake Bulldogs vs. North Carolina Central Eagles|North Carolina Central Eagles|spread": {
     "captured_at": "2026-12-11T03:14:25.886106+00:00",
     "edge_type": "spread"
+  },
+  "Georgetown Hoyas vs. North Carolina Tar Heels|over": {
+    "captured_at": "2026-12-11T17:09:39.544208+00:00",
+    "edge_type": "over"
   }
 }
