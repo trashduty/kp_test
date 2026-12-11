@@ -8478,5 +8478,33 @@
   "Villanova Wildcats vs. Wisconsin Badgers|Villanova Wildcats|moneyline": {
     "captured_at": "2026-12-11T21:09:51.450042+00:00",
     "edge_type": "moneyline"
+  },
+  "Michigan St Spartans vs. Merrimack Warriors|Merrimack Warriors|spread": {
+    "captured_at": "2026-12-11T22:10:04.020535+00:00",
+    "edge_type": "spread"
+  },
+  "Illinois Fighting Illini vs. Penn State Nittany Lions|Penn State Nittany Lions|spread": {
+    "captured_at": "2026-12-11T22:10:04.020679+00:00",
+    "edge_type": "spread"
+  },
+  "Ole Miss Rebels vs. UL Monroe Warhawks|UL Monroe Warhawks|spread": {
+    "captured_at": "2026-12-11T22:10:04.020821+00:00",
+    "edge_type": "spread"
+  },
+  "Vanderbilt Commodores vs. West Georgia Wolves|West Georgia Wolves|spread": {
+    "captured_at": "2026-12-11T22:10:04.020908+00:00",
+    "edge_type": "spread"
+  },
+  "Jacksonville St Gamecocks vs. East Tennessee St Buccaneers|Jacksonville St Gamecocks|spread": {
+    "captured_at": "2026-12-11T22:10:04.021746+00:00",
+    "edge_type": "spread"
+  },
+  "Jacksonville St Gamecocks vs. East Tennessee St Buccaneers|Jacksonville St Gamecocks|moneyline": {
+    "captured_at": "2026-12-11T22:10:04.021770+00:00",
+    "edge_type": "moneyline"
+  },
+  "George Mason Patriots vs. Old Dominion Monarchs|Old Dominion Monarchs|spread": {
+    "captured_at": "2026-12-11T22:10:04.022438+00:00",
+    "edge_type": "spread"
   }
 }
