@@ -8506,5 +8506,49 @@
   "George Mason Patriots vs. Old Dominion Monarchs|Old Dominion Monarchs|spread": {
     "captured_at": "2026-12-11T22:10:04.022438+00:00",
     "edge_type": "spread"
+  },
+  "Quinnipiac Bobcats vs. Hofstra Pride|Quinnipiac Bobcats|spread": {
+    "captured_at": "2026-12-11T23:10:37.202309+00:00",
+    "edge_type": "spread"
+  },
+  "Texas A&M Aggies vs. Florida St Seminoles|Texas A&M Aggies|spread": {
+    "captured_at": "2026-12-11T23:10:37.203554+00:00",
+    "edge_type": "spread"
+  },
+  "Texas A&M Aggies vs. Florida St Seminoles|Texas A&M Aggies|moneyline": {
+    "captured_at": "2026-12-11T23:10:37.203581+00:00",
+    "edge_type": "moneyline"
+  },
+  "UNLV Rebels vs. Washington St Cougars|UNLV Rebels|spread": {
+    "captured_at": "2026-12-11T23:10:37.203933+00:00",
+    "edge_type": "spread"
+  },
+  "UNLV Rebels vs. Washington St Cougars|UNLV Rebels|moneyline": {
+    "captured_at": "2026-12-11T23:10:37.203957+00:00",
+    "edge_type": "moneyline"
+  },
+  "BYU Cougars vs. CSU Fullerton Titans|CSU Fullerton Titans|spread": {
+    "captured_at": "2026-12-11T23:10:37.204537+00:00",
+    "edge_type": "spread"
+  },
+  "SE Missouri St Redhawks vs. UMKC Kangaroos|over": {
+    "captured_at": "2026-12-11T23:10:37.204645+00:00",
+    "edge_type": "over"
+  },
+  "Pacific Tigers vs. Utah Valley Wolverines|Pacific Tigers|moneyline": {
+    "captured_at": "2026-12-11T23:10:37.204947+00:00",
+    "edge_type": "moneyline"
+  },
+  "Cal Poly Mustangs vs. Montana Grizzlies|Cal Poly Mustangs|moneyline": {
+    "captured_at": "2026-12-11T23:10:37.205085+00:00",
+    "edge_type": "moneyline"
+  },
+  "Marquette Golden Eagles vs. Mississippi St Bulldogs|under": {
+    "captured_at": "2026-12-11T23:10:37.205417+00:00",
+    "edge_type": "under"
+  },
+  "Nevada Wolf Pack vs. Sam Houston St Bearkats|Sam Houston St Bearkats|spread": {
+    "captured_at": "2026-12-11T23:10:37.206544+00:00",
+    "edge_type": "spread"
   }
 }
