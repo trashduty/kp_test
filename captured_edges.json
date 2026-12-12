@@ -8570,5 +8570,25 @@
   "Boise State Broncos vs. Texas A&M-CC Islanders|Texas A&M-CC Islanders|spread": {
     "captured_at": "2026-12-12T03:12:50.155109+00:00",
     "edge_type": "spread"
+  },
+  "Maine Black Bears vs. Boston Univ. Terriers|Maine Black Bears|spread": {
+    "captured_at": "2026-12-12T04:12:13.192666+00:00",
+    "edge_type": "spread"
+  },
+  "Eastern Illinois Panthers vs. Arkansas-Pine Bluff Golden Lions|over": {
+    "captured_at": "2026-12-12T04:12:13.194522+00:00",
+    "edge_type": "over"
+  },
+  "Valparaiso Beacons vs. Chicago St Cougars|Chicago St Cougars|spread": {
+    "captured_at": "2026-12-12T04:12:13.194856+00:00",
+    "edge_type": "spread"
+  },
+  "Louisiana Tech Bulldogs vs. Stephen F. Austin Lumberjacks|Stephen F. Austin Lumberjacks|spread": {
+    "captured_at": "2026-12-12T04:12:13.195457+00:00",
+    "edge_type": "spread"
+  },
+  "Hawai'i Rainbow Warriors vs. SE Louisiana Lions|SE Louisiana Lions|spread": {
+    "captured_at": "2026-12-12T04:12:13.197435+00:00",
+    "edge_type": "spread"
   }
 }
