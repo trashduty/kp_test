@@ -11,8 +11,8 @@ categories: [basketball, preview]
 
 <div class="betting-lines">
   <h3>Betting Lines</h3>
-  <p><strong>Spread:</strong> St. John's Red Storm -4.5</p>
-  <p><strong>Moneyline:</strong> St. John's Red Storm (-200) | Alabama Crimson Tide (+161)</p>
+  <p><strong>Spread:</strong> St. John's Red Storm -3.5</p>
+  <p><strong>Moneyline:</strong> St. John's Red Storm (-182) | Alabama Crimson Tide (+152)</p>
   <p><strong>Total:</strong> 172.5</p>
 </div>
 
@@ -24,17 +24,17 @@ categories: [basketball, preview]
 All that being said, here's how our model prices this game.
 
 ### Spread
-- **St. John's Red Storm**: -4.5, Edge For Covering Spread: -2.4%
-- **Alabama Crimson Tide**: 4.5, Edge For Covering Spread: -2.4%
+- **St. John's Red Storm**: -3.5, Edge For Covering Spread: -1.1%
+- **Alabama Crimson Tide**: 3.5, Edge For Covering Spread: -3.6%
 
 ### Moneyline
-- **St. John's Red Storm Win Probability**: 64.8%, Moneyline Edge: -1.9%
-- **Alabama Crimson Tide Win Probability**: 35.2%, Moneyline Edge: -3.0%
+- **St. John's Red Storm Win Probability**: 64.0%, Moneyline Edge: -0.6%
+- **Alabama Crimson Tide Win Probability**: 36.0%, Moneyline Edge: -3.6%
 
 ### Total
-- **Predicted Total**: 172.5
-- Edge For Covering The Over: -2.4%
-- Edge For Covering The Under: -2.4%
+- **Predicted Total**: 173.0
+- Edge For Covering The Over: -3.2%
+- Edge For Covering The Under: -1.6%
 
 ---
 
@@ -42,10 +42,10 @@ To see predictions for spreads, moneylines, and totals for every D1 men's colleg
 
 ### Game Analysis & Betting Breakdown
 #### Setting the Stage
-When St. John's Red Storm (30-7) travels to face Alabama Crimson Tide (25-10) at Coleman Coliseum, we're looking at a matchup between two programs with similar profiles in the national landscape. The early betting action has shaped into St. John's Red Storm favored by 4.5 points, with the total sitting at 172.5. These numbers tell us a story, but let's dig deeper into what's really happening on the court.
+When St. John's Red Storm (30-7) travels to face Alabama Crimson Tide (25-10) at Coleman Coliseum, we're looking at a matchup between two programs with similar profiles in the national landscape. The early betting action has shaped into St. John's Red Storm favored by 3.5 points, with the total sitting at 172.5. These numbers tell us a story, but let's dig deeper into what's really happening on the court.
 
 #### Breaking Down the Spread
-The 4.5-point spread indicates St. John's Red Storm is viewed as the better team, but this isn't an overwhelming edge. Alabama Crimson Tide has a legitimate path to covering or winning outright. The total of 172.5 points to a track meet. The books are anticipating fireworks with both teams getting their shots up. 
+The 3.5-point spread indicates St. John's Red Storm is viewed as the better team, but this isn't an overwhelming edge. Alabama Crimson Tide has a legitimate path to covering or winning outright. The total of 172.5 points to a track meet. The books are anticipating fireworks with both teams getting their shots up. 
 
 #### Offensive Firepower
 **St. John's Red Storm** bring an offensive efficiency of 114.13 (ranked #70 nationally). They're solid offensively, capable of putting up points but not overwhelming. Their 33.5% three-point shooting is serviceable but won't scare anyone. 

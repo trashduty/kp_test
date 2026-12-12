@@ -12,7 +12,7 @@ categories: [basketball, preview]
 <div class="betting-lines">
   <h3>Betting Lines</h3>
   <p><strong>Spread:</strong> Texas Longhorns -1.5</p>
-  <p><strong>Moneyline:</strong> Miami Hurricanes (+107) | Texas Longhorns (-131)</p>
+  <p><strong>Moneyline:</strong> Miami Hurricanes (-105) | Texas Longhorns (-115)</p>
   <p><strong>Total:</strong> 153.5</p>
 </div>
 
@@ -24,17 +24,17 @@ categories: [basketball, preview]
 All that being said, here's how our model prices this game.
 
 ### Spread
-- **Miami Hurricanes**: 1.5, Edge For Covering Spread: **0.8%**
-- **Texas Longhorns**: -1.5, Edge For Covering Spread: -5.6%
+- **Miami Hurricanes**: 1.5, Edge For Covering Spread: **0.4%**
+- **Texas Longhorns**: -1.5, Edge For Covering Spread: -5.5%
 
 ### Moneyline
-- **Miami Hurricanes Win Probability**: 49.0%, Moneyline Edge: **0.8%**
-- **Texas Longhorns Win Probability**: 51.0%, Moneyline Edge: -5.7%
+- **Miami Hurricanes Win Probability**: 50.5%, Moneyline Edge: -0.8%
+- **Texas Longhorns Win Probability**: 49.5%, Moneyline Edge: -3.9%
 
 ### Total
-- **Predicted Total**: 154.0
-- Edge For Covering The Over: -1.5%
-- Edge For Covering The Under: -3.2%
+- **Predicted Total**: 153.5
+- Edge For Covering The Over: -2.4%
+- Edge For Covering The Under: -4.1%
 
 ---
 

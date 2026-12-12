@@ -11,8 +11,8 @@ categories: [basketball, preview]
 
 <div class="betting-lines">
   <h3>Betting Lines</h3>
-  <p><strong>Spread:</strong> Kansas Jayhawks -1.0</p>
-  <p><strong>Moneyline:</strong> Kansas Jayhawks (-112) | UConn Huskies (-109)</p>
+  <p><strong>Spread:</strong> UConn Huskies -3.5</p>
+  <p><strong>Moneyline:</strong> Kansas Jayhawks (+148) | UConn Huskies (-175)</p>
   <p><strong>Total:</strong> 149.5</p>
 </div>
 
@@ -24,17 +24,17 @@ categories: [basketball, preview]
 All that being said, here's how our model prices this game.
 
 ### Spread
-- **Kansas Jayhawks**: -1.0, Edge For Covering Spread: -1.2%
-- **UConn Huskies**: 1.0, Edge For Covering Spread: -3.5%
+- **Kansas Jayhawks**: 3.5, Edge For Covering Spread: **4.9%**
+- **UConn Huskies**: -3.5, Edge For Covering Spread: -9.7%
 
 ### Moneyline
-- **Kansas Jayhawks Win Probability**: 53.1%, Moneyline Edge: **0.3%**
-- **UConn Huskies Win Probability**: 46.9%, Moneyline Edge: -5.4%
+- **Kansas Jayhawks Win Probability**: 47.4%, Moneyline Edge: **7.1%**
+- **UConn Huskies Win Probability**: 52.6%, Moneyline Edge: -11.0%
 
 ### Total
-- **Predicted Total**: 149.5
-- Edge For Covering The Over: -2.4%
-- Edge For Covering The Under: -2.4%
+- **Predicted Total**: 149.0
+- Edge For Covering The Over: -1.4%
+- Edge For Covering The Under: -3.8%
 
 ---
 
@@ -42,10 +42,10 @@ To see predictions for spreads, moneylines, and totals for every D1 men's colleg
 
 ### Game Analysis & Betting Breakdown
 #### Setting the Stage
-When Kansas Jayhawks (24-11) travels to face UConn Huskies (34-6) at Gampel Pavilion, we're looking at a matchup between two programs with similar profiles in the national landscape. The early betting action has shaped into Kansas Jayhawks favored by 1.0 points, with the total sitting at 149.5. These numbers tell us a story, but let's dig deeper into what's really happening on the court.
+When Kansas Jayhawks (24-11) travels to face UConn Huskies (34-6) at Gampel Pavilion, we're looking at a matchup between two programs with similar profiles in the national landscape. The early betting action has shaped into UConn Huskies favored by 3.5 points, with the total sitting at 149.5. These numbers tell us a story, but let's dig deeper into what's really happening on the court.
 
 #### Breaking Down the Spread
-A spread under 3 points suggests the books see this as essentially a coin flip. Kansas Jayhawks's 1.0-point cushion reflects home court advantage more than a talent gap. The total of 149.5 sits right around league average, indicating a standard pace without extreme scoring expectations either way. 
+The 3.5-point spread indicates UConn Huskies is viewed as the better team, but this isn't an overwhelming edge. Kansas Jayhawks has a legitimate path to covering or winning outright. The total of 149.5 sits right around league average, indicating a standard pace without extreme scoring expectations either way. 
 
 #### Offensive Firepower
 **Kansas Jayhawks** bring an offensive efficiency of 108.97 (ranked #162 nationally). Scoring has been a struggle, and they'll need their best offensive showing to hit their number. Their 34.6% three-point shooting is serviceable but won't scare anyone. 

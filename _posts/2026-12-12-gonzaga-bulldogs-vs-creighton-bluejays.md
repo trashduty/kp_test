@@ -12,7 +12,7 @@ categories: [basketball, preview]
 <div class="betting-lines">
   <h3>Betting Lines</h3>
   <p><strong>Spread:</strong> Gonzaga Bulldogs -1.5</p>
-  <p><strong>Moneyline:</strong> Gonzaga Bulldogs (-124) | Creighton Bluejays (+103)</p>
+  <p><strong>Moneyline:</strong> Gonzaga Bulldogs (-120) | Creighton Bluejays (-100)</p>
   <p><strong>Total:</strong> 159.5</p>
 </div>
 
@@ -28,13 +28,13 @@ All that being said, here's how our model prices this game.
 - **Creighton Bluejays**: 1.5, Edge For Covering Spread: -2.4%
 
 ### Moneyline
-- **Gonzaga Bulldogs Win Probability**: 52.5%, Moneyline Edge: -2.9%
-- **Creighton Bluejays Win Probability**: 47.5%, Moneyline Edge: -1.7%
+- **Gonzaga Bulldogs Win Probability**: 52.1%, Moneyline Edge: -2.5%
+- **Creighton Bluejays Win Probability**: 47.9%, Moneyline Edge: -2.1%
 
 ### Total
-- **Predicted Total**: 159.0
-- Edge For Covering The Over: -1.5%
-- Edge For Covering The Under: -3.2%
+- **Predicted Total**: 159.5
+- Edge For Covering The Over: -2.4%
+- Edge For Covering The Under: -2.4%
 
 ---
 
