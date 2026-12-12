@@ -8550,5 +8550,9 @@
   "Nevada Wolf Pack vs. Sam Houston St Bearkats|Sam Houston St Bearkats|spread": {
     "captured_at": "2026-12-11T23:10:37.206544+00:00",
     "edge_type": "spread"
+  },
+  "SE Missouri St Redhawks vs. UMKC Kangaroos|UMKC Kangaroos|spread": {
+    "captured_at": "2026-12-12T01:14:35.937274+00:00",
+    "edge_type": "spread"
   }
 }
