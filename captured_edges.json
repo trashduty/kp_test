@@ -8554,5 +8554,21 @@
   "SE Missouri St Redhawks vs. UMKC Kangaroos|UMKC Kangaroos|spread": {
     "captured_at": "2026-12-12T01:14:35.937274+00:00",
     "edge_type": "spread"
+  },
+  "New Hampshire Wildcats vs. Dartmouth Big Green|New Hampshire Wildcats|spread": {
+    "captured_at": "2026-12-12T03:12:50.153979+00:00",
+    "edge_type": "spread"
+  },
+  "New Hampshire Wildcats vs. Dartmouth Big Green|New Hampshire Wildcats|moneyline": {
+    "captured_at": "2026-12-12T03:12:50.154010+00:00",
+    "edge_type": "moneyline"
+  },
+  "New Hampshire Wildcats vs. Dartmouth Big Green|under": {
+    "captured_at": "2026-12-12T03:12:50.154041+00:00",
+    "edge_type": "under"
+  },
+  "Boise State Broncos vs. Texas A&M-CC Islanders|Texas A&M-CC Islanders|spread": {
+    "captured_at": "2026-12-12T03:12:50.155109+00:00",
+    "edge_type": "spread"
   }
 }
