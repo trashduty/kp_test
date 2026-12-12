@@ -8590,5 +8590,13 @@
   "Hawai'i Rainbow Warriors vs. SE Louisiana Lions|SE Louisiana Lions|spread": {
     "captured_at": "2026-12-12T04:12:13.197435+00:00",
     "edge_type": "spread"
+  },
+  "Eastern Illinois Panthers vs. Arkansas-Pine Bluff Golden Lions|Arkansas-Pine Bluff Golden Lions|spread": {
+    "captured_at": "2026-12-12T05:10:37.872248+00:00",
+    "edge_type": "spread"
+  },
+  "Louisiana Tech Bulldogs vs. Stephen F. Austin Lumberjacks|Stephen F. Austin Lumberjacks|moneyline": {
+    "captured_at": "2026-12-12T05:10:37.872525+00:00",
+    "edge_type": "moneyline"
   }
 }
