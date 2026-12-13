@@ -8642,5 +8642,13 @@
   "Iowa State Cyclones vs. North Carolina Central Eagles|North Carolina Central Eagles|spread": {
     "captured_at": "2026-12-13T04:12:22.390710+00:00",
     "edge_type": "spread"
+  },
+  "Eastern Kentucky Colonels vs. Lipscomb Bisons|Eastern Kentucky Colonels|moneyline": {
+    "captured_at": "2026-12-13T05:10:25.243880+00:00",
+    "edge_type": "moneyline"
+  },
+  "Loyola (MD) Greyhounds vs. Central Connecticut St Blue Devils|under": {
+    "captured_at": "2026-12-13T05:10:25.244256+00:00",
+    "edge_type": "under"
   }
 }
