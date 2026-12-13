@@ -8650,5 +8650,33 @@
   "Loyola (MD) Greyhounds vs. Central Connecticut St Blue Devils|under": {
     "captured_at": "2026-12-13T05:10:25.244256+00:00",
     "edge_type": "under"
+  },
+  "Tenn-Martin Skyhawks vs. Northwestern St Demons|Northwestern St Demons|spread": {
+    "captured_at": "2026-12-13T23:09:08.191796+00:00",
+    "edge_type": "spread"
+  },
+  "Belmont Bruins vs. Charleston Cougars|Belmont Bruins|spread": {
+    "captured_at": "2026-12-13T23:09:08.191868+00:00",
+    "edge_type": "spread"
+  },
+  "Belmont Bruins vs. Charleston Cougars|Belmont Bruins|moneyline": {
+    "captured_at": "2026-12-13T23:09:08.191893+00:00",
+    "edge_type": "moneyline"
+  },
+  "UC Davis Aggies vs. Cal Baptist Lancers|UC Davis Aggies|moneyline": {
+    "captured_at": "2026-12-13T23:09:08.192044+00:00",
+    "edge_type": "moneyline"
+  },
+  "Stanford Cardinal vs. N Colorado Bears|N Colorado Bears|spread": {
+    "captured_at": "2026-12-13T23:09:08.192287+00:00",
+    "edge_type": "spread"
+  },
+  "Oregon St Beavers vs. Arizona St Sun Devils|Oregon St Beavers|spread": {
+    "captured_at": "2026-12-13T23:09:08.192371+00:00",
+    "edge_type": "spread"
+  },
+  "Oregon St Beavers vs. Arizona St Sun Devils|Oregon St Beavers|moneyline": {
+    "captured_at": "2026-12-13T23:09:08.192395+00:00",
+    "edge_type": "moneyline"
   }
 }
