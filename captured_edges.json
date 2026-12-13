@@ -8618,5 +8618,29 @@
   "Virginia Cavaliers vs. Western Carolina Catamounts|Western Carolina Catamounts|spread": {
     "captured_at": "2026-12-12T20:09:58.711277+00:00",
     "edge_type": "spread"
+  },
+  "Virginia Tech Hokies vs. Radford Highlanders|Radford Highlanders|spread": {
+    "captured_at": "2026-12-13T04:12:22.388528+00:00",
+    "edge_type": "spread"
+  },
+  "Georgia Bulldogs vs. Alabama A&M Bulldogs|Alabama A&M Bulldogs|spread": {
+    "captured_at": "2026-12-13T04:12:22.389061+00:00",
+    "edge_type": "spread"
+  },
+  "West Virginia Mountaineers vs. Coppin St Eagles|Coppin St Eagles|spread": {
+    "captured_at": "2026-12-13T04:12:22.389396+00:00",
+    "edge_type": "spread"
+  },
+  "Auburn Tigers vs. Alabama St Hornets|Alabama St Hornets|spread": {
+    "captured_at": "2026-12-13T04:12:22.389875+00:00",
+    "edge_type": "spread"
+  },
+  "Auburn Tigers vs. Alabama St Hornets|over": {
+    "captured_at": "2026-12-13T04:12:22.389919+00:00",
+    "edge_type": "over"
+  },
+  "Iowa State Cyclones vs. North Carolina Central Eagles|North Carolina Central Eagles|spread": {
+    "captured_at": "2026-12-13T04:12:22.390710+00:00",
+    "edge_type": "spread"
   }
 }
