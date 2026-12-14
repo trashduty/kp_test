@@ -8682,5 +8682,9 @@
   "Howard Bison vs. Towson Tigers|Howard Bison|spread": {
     "captured_at": "2026-12-14T01:17:34.362583+00:00",
     "edge_type": "spread"
+  },
+  "Howard Bison vs. Towson Tigers|Howard Bison|moneyline": {
+    "captured_at": "2026-12-14T04:14:13.912196+00:00",
+    "edge_type": "moneyline"
   }
 }
