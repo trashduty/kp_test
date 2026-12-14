@@ -8678,5 +8678,9 @@
   "Oregon St Beavers vs. Arizona St Sun Devils|Oregon St Beavers|moneyline": {
     "captured_at": "2026-12-13T23:09:08.192395+00:00",
     "edge_type": "moneyline"
+  },
+  "Howard Bison vs. Towson Tigers|Howard Bison|spread": {
+    "captured_at": "2026-12-14T01:17:34.362583+00:00",
+    "edge_type": "spread"
   }
 }
