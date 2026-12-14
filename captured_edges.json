@@ -8698,5 +8698,77 @@
   "South Carolina Gamecocks vs. Clemson Tigers|South Carolina Gamecocks|moneyline": {
     "captured_at": "2026-12-14T18:12:21.896566+00:00",
     "edge_type": "moneyline"
+  },
+  "Morehead St Eagles vs. North Alabama Lions|Morehead St Eagles|moneyline": {
+    "captured_at": "2026-12-14T20:10:29.658590+00:00",
+    "edge_type": "moneyline"
+  },
+  "UIC Flames vs. Indiana St Sycamores|Indiana St Sycamores|spread": {
+    "captured_at": "2026-12-14T20:10:29.658810+00:00",
+    "edge_type": "spread"
+  },
+  "Ole Miss Rebels vs. Youngstown St Penguins|Youngstown St Penguins|spread": {
+    "captured_at": "2026-12-14T20:10:29.658864+00:00",
+    "edge_type": "spread"
+  },
+  "Duke Blue Devils vs. Campbell Fighting Camels|Campbell Fighting Camels|spread": {
+    "captured_at": "2026-12-14T20:10:29.659161+00:00",
+    "edge_type": "spread"
+  },
+  "High Point Panthers vs. North Carolina Central Eagles|North Carolina Central Eagles|spread": {
+    "captured_at": "2026-12-14T20:10:29.659319+00:00",
+    "edge_type": "spread"
+  },
+  "UConn Huskies vs. Delaware St Hornets|Delaware St Hornets|spread": {
+    "captured_at": "2026-12-14T20:10:29.659400+00:00",
+    "edge_type": "spread"
+  },
+  "Pittsburgh Panthers vs. Drexel Dragons|Drexel Dragons|spread": {
+    "captured_at": "2026-12-14T20:10:29.659573+00:00",
+    "edge_type": "spread"
+  },
+  "Duquesne Dukes vs. Delaware Blue Hens|Delaware Blue Hens|spread": {
+    "captured_at": "2026-12-14T20:10:29.659623+00:00",
+    "edge_type": "spread"
+  },
+  "Texas Tech Red Raiders vs. Incarnate Word Cardinals|Incarnate Word Cardinals|spread": {
+    "captured_at": "2026-12-14T20:10:29.659674+00:00",
+    "edge_type": "spread"
+  },
+  "Mississippi St Bulldogs vs. Miss Valley St Delta Devils|Miss Valley St Delta Devils|spread": {
+    "captured_at": "2026-12-14T20:10:29.659784+00:00",
+    "edge_type": "spread"
+  },
+  "Creighton Bluejays vs. Mt. St. Mary's Mountaineers|Mt. St. Mary's Mountaineers|spread": {
+    "captured_at": "2026-12-14T20:10:29.659892+00:00",
+    "edge_type": "spread"
+  },
+  "Tulsa Golden Hurricane vs. Jackson St Tigers|Jackson St Tigers|spread": {
+    "captured_at": "2026-12-14T20:10:29.659977+00:00",
+    "edge_type": "spread"
+  },
+  "Evansville Purple Aces vs. Drake Bulldogs|Evansville Purple Aces|spread": {
+    "captured_at": "2026-12-14T20:10:29.660204+00:00",
+    "edge_type": "spread"
+  },
+  "Auburn Tigers vs. Middle Tennessee Blue Raiders|Middle Tennessee Blue Raiders|spread": {
+    "captured_at": "2026-12-14T20:10:29.660253+00:00",
+    "edge_type": "spread"
+  },
+  "St. Thomas (MN) Tommies vs. UC San Diego Tritons|St. Thomas (MN) Tommies|moneyline": {
+    "captured_at": "2026-12-14T20:10:29.660376+00:00",
+    "edge_type": "moneyline"
+  },
+  "Omaha Mavericks vs. Sam Houston St Bearkats|Sam Houston St Bearkats|moneyline": {
+    "captured_at": "2026-12-14T20:10:29.660484+00:00",
+    "edge_type": "moneyline"
+  },
+  "New Mexico Lobos vs. Mercer Bears|Mercer Bears|spread": {
+    "captured_at": "2026-12-14T20:10:29.660677+00:00",
+    "edge_type": "spread"
+  },
+  "BYU Cougars vs. Weber State Wildcats|Weber State Wildcats|spread": {
+    "captured_at": "2026-12-14T20:10:29.660728+00:00",
+    "edge_type": "spread"
   }
 }
