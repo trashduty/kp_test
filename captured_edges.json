@@ -8686,5 +8686,17 @@
   "Howard Bison vs. Towson Tigers|Howard Bison|moneyline": {
     "captured_at": "2026-12-14T04:14:13.912196+00:00",
     "edge_type": "moneyline"
+  },
+  "NC State Wolfpack vs. North Carolina Tar Heels|NC State Wolfpack|spread": {
+    "captured_at": "2026-12-14T18:12:21.896298+00:00",
+    "edge_type": "spread"
+  },
+  "NC State Wolfpack vs. North Carolina Tar Heels|NC State Wolfpack|moneyline": {
+    "captured_at": "2026-12-14T18:12:21.896345+00:00",
+    "edge_type": "moneyline"
+  },
+  "South Carolina Gamecocks vs. Clemson Tigers|South Carolina Gamecocks|moneyline": {
+    "captured_at": "2026-12-14T18:12:21.896566+00:00",
+    "edge_type": "moneyline"
   }
 }
