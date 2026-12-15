@@ -8822,5 +8822,21 @@
   "Troy Trojans vs. Louisiana Tech Bulldogs|Troy Trojans|spread": {
     "captured_at": "2026-12-15T20:10:05.143030+00:00",
     "edge_type": "spread"
+  },
+  "Florida St Seminoles vs. Jacksonville Dolphins|Jacksonville Dolphins|spread": {
+    "captured_at": "2026-12-15T21:10:00.412754+00:00",
+    "edge_type": "spread"
+  },
+  "Tennessee Volunteers vs. Morehead St Eagles|Morehead St Eagles|spread": {
+    "captured_at": "2026-12-15T21:10:00.413606+00:00",
+    "edge_type": "spread"
+  },
+  "Boise State Broncos vs. Utah Valley Wolverines|Utah Valley Wolverines|spread": {
+    "captured_at": "2026-12-15T21:10:00.414007+00:00",
+    "edge_type": "spread"
+  },
+  "Utah Utes vs. Portland Pilots|under": {
+    "captured_at": "2026-12-15T21:10:00.414059+00:00",
+    "edge_type": "under"
   }
 }
