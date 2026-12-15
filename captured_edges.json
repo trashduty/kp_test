@@ -8778,5 +8778,33 @@
   "Omaha Mavericks vs. Sam Houston St Bearkats|Sam Houston St Bearkats|spread": {
     "captured_at": "2026-12-14T23:09:52.913098+00:00",
     "edge_type": "spread"
+  },
+  "Georgia Bulldogs vs. West Georgia Wolves|West Georgia Wolves|spread": {
+    "captured_at": "2026-12-15T19:08:03.424280+00:00",
+    "edge_type": "spread"
+  },
+  "Toledo Rockets vs. Oakland Golden Grizzlies|Toledo Rockets|moneyline": {
+    "captured_at": "2026-12-15T19:08:03.424993+00:00",
+    "edge_type": "moneyline"
+  },
+  "Georgia Southern Eagles vs. Coastal Carolina Chanticleers|under": {
+    "captured_at": "2026-12-15T19:08:03.425083+00:00",
+    "edge_type": "under"
+  },
+  "West Virginia Mountaineers vs. Northern Arizona Lumberjacks|Northern Arizona Lumberjacks|spread": {
+    "captured_at": "2026-12-15T19:08:03.425155+00:00",
+    "edge_type": "spread"
+  },
+  "Bowling Green Falcons vs. Miami (OH) RedHawks|Miami (OH) RedHawks|moneyline": {
+    "captured_at": "2026-12-15T19:08:03.425632+00:00",
+    "edge_type": "moneyline"
+  },
+  "South Florida Bulls vs. Alabama Crimson Tide|South Florida Bulls|spread": {
+    "captured_at": "2026-12-15T19:08:03.425813+00:00",
+    "edge_type": "spread"
+  },
+  "Syracuse Orange vs. Canisius Golden Griffins|Canisius Golden Griffins|spread": {
+    "captured_at": "2026-12-15T19:08:03.425950+00:00",
+    "edge_type": "spread"
   }
 }
