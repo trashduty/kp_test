@@ -8854,5 +8854,17 @@
   "Louisville Cardinals vs. LIU Sharks|LIU Sharks|spread": {
     "captured_at": "2026-12-15T22:10:16.604152+00:00",
     "edge_type": "spread"
+  },
+  "Minnesota Golden Gophers vs. Texas Southern Tigers|under": {
+    "captured_at": "2026-12-15T23:09:47.886302+00:00",
+    "edge_type": "under"
+  },
+  "Minnesota Golden Gophers vs. Texas Southern Tigers|Texas Southern Tigers|spread": {
+    "captured_at": "2026-12-15T23:09:47.886357+00:00",
+    "edge_type": "spread"
+  },
+  "Utah Utes vs. Portland Pilots|Portland Pilots|spread": {
+    "captured_at": "2026-12-15T23:09:47.886608+00:00",
+    "edge_type": "spread"
   }
 }
