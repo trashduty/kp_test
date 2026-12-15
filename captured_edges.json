@@ -8838,5 +8838,21 @@
   "Utah Utes vs. Portland Pilots|under": {
     "captured_at": "2026-12-15T21:10:00.414059+00:00",
     "edge_type": "under"
+  },
+  "West Florida Argonauts vs. Alabama St Hornets|over": {
+    "captured_at": "2026-12-15T22:10:16.601952+00:00",
+    "edge_type": "over"
+  },
+  "Saint Joseph's Hawks vs. Maryland-Eastern Shore Hawks|Maryland-Eastern Shore Hawks|spread": {
+    "captured_at": "2026-12-15T22:10:16.602974+00:00",
+    "edge_type": "spread"
+  },
+  "Troy Trojans vs. Louisiana Tech Bulldogs|Troy Trojans|moneyline": {
+    "captured_at": "2026-12-15T22:10:16.603935+00:00",
+    "edge_type": "moneyline"
+  },
+  "Louisville Cardinals vs. LIU Sharks|LIU Sharks|spread": {
+    "captured_at": "2026-12-15T22:10:16.604152+00:00",
+    "edge_type": "spread"
   }
 }
