@@ -8806,5 +8806,21 @@
   "Syracuse Orange vs. Canisius Golden Griffins|Canisius Golden Griffins|spread": {
     "captured_at": "2026-12-15T19:08:03.425950+00:00",
     "edge_type": "spread"
+  },
+  "West Virginia Mountaineers vs. Northern Arizona Lumberjacks|over": {
+    "captured_at": "2026-12-15T20:10:05.140928+00:00",
+    "edge_type": "over"
+  },
+  "Louisiana Ragin' Cajuns vs. UL Monroe Warhawks|UL Monroe Warhawks|spread": {
+    "captured_at": "2026-12-15T20:10:05.142125+00:00",
+    "edge_type": "spread"
+  },
+  "Texas State Bobcats vs. San Francisco Dons|Texas State Bobcats|spread": {
+    "captured_at": "2026-12-15T20:10:05.142838+00:00",
+    "edge_type": "spread"
+  },
+  "Troy Trojans vs. Louisiana Tech Bulldogs|Troy Trojans|spread": {
+    "captured_at": "2026-12-15T20:10:05.143030+00:00",
+    "edge_type": "spread"
   }
 }
