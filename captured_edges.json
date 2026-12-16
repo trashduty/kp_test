@@ -8874,5 +8874,13 @@
   "North Dakota Fighting Hawks vs. Green Bay Phoenix|Green Bay Phoenix|spread": {
     "captured_at": "2026-12-16T18:09:41.299561+00:00",
     "edge_type": "spread"
+  },
+  "Duke Blue Devils vs. Grambling St Tigers|Grambling St Tigers|spread": {
+    "captured_at": "2026-12-16T19:06:06.729132+00:00",
+    "edge_type": "spread"
+  },
+  "UC Davis Aggies vs. Idaho State Bengals|UC Davis Aggies|moneyline": {
+    "captured_at": "2026-12-16T19:06:06.729211+00:00",
+    "edge_type": "moneyline"
   }
 }
