@@ -8910,5 +8910,21 @@
   "Saint Mary's Gaels vs. Iona Gaels|Iona Gaels|spread": {
     "captured_at": "2026-12-17T20:08:39.631685+00:00",
     "edge_type": "spread"
+  },
+  "Charleston Cougars vs. N Colorado Bears|N Colorado Bears|spread": {
+    "captured_at": "2026-12-17T21:07:13.275424+00:00",
+    "edge_type": "spread"
+  },
+  "UC Santa Barbara Gauchos vs. Weber State Wildcats|UC Santa Barbara Gauchos|spread": {
+    "captured_at": "2026-12-17T21:07:13.277126+00:00",
+    "edge_type": "spread"
+  },
+  "Missouri St Bears vs. Iowa State Cyclones|Missouri St Bears|spread": {
+    "captured_at": "2026-12-17T21:07:13.277250+00:00",
+    "edge_type": "spread"
+  },
+  "UC Irvine Anteaters vs. New Mexico Lobos|UC Irvine Anteaters|spread": {
+    "captured_at": "2026-12-17T21:07:13.277750+00:00",
+    "edge_type": "spread"
   }
 }
