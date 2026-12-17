@@ -8898,5 +8898,17 @@
   "Florida Gators vs. Grand Canyon Antelopes|Grand Canyon Antelopes|spread": {
     "captured_at": "2026-12-17T19:07:32.734546+00:00",
     "edge_type": "spread"
+  },
+  "Davidson Wildcats vs. Drake Bulldogs|Davidson Wildcats|moneyline": {
+    "captured_at": "2026-12-17T20:08:39.631197+00:00",
+    "edge_type": "moneyline"
+  },
+  "UC Riverside Highlanders vs. Utah Tech Trailblazers|Utah Tech Trailblazers|spread": {
+    "captured_at": "2026-12-17T20:08:39.631542+00:00",
+    "edge_type": "spread"
+  },
+  "Saint Mary's Gaels vs. Iona Gaels|Iona Gaels|spread": {
+    "captured_at": "2026-12-17T20:08:39.631685+00:00",
+    "edge_type": "spread"
   }
 }
