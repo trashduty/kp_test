@@ -8950,5 +8950,13 @@
   "Louisville Cardinals vs. Eastern Michigan Eagles|Eastern Michigan Eagles|spread": {
     "captured_at": "2026-12-18T21:06:53.939210+00:00",
     "edge_type": "spread"
+  },
+  "Arkansas St Red Wolves vs. Georgia Southern Eagles|under": {
+    "captured_at": "2026-12-18T22:07:05.989008+00:00",
+    "edge_type": "under"
+  },
+  "St. Bonaventure Bonnies vs. Mercyhurst Lakers|under": {
+    "captured_at": "2026-12-18T22:07:05.991562+00:00",
+    "edge_type": "under"
   }
 }
