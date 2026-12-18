@@ -8926,5 +8926,13 @@
   "UC Irvine Anteaters vs. New Mexico Lobos|UC Irvine Anteaters|spread": {
     "captured_at": "2026-12-17T21:07:13.277750+00:00",
     "edge_type": "spread"
+  },
+  "Air Force Falcons vs. Alabama St Hornets|Alabama St Hornets|spread": {
+    "captured_at": "2026-12-18T03:10:21.249054+00:00",
+    "edge_type": "spread"
+  },
+  "Pacific Tigers vs. Southern Jaguars|under": {
+    "captured_at": "2026-12-18T03:10:21.249517+00:00",
+    "edge_type": "under"
   }
 }
