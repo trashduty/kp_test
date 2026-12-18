@@ -8946,5 +8946,9 @@
   "Maryland Terrapins vs. South Carolina Gamecocks|South Carolina Gamecocks|spread": {
     "captured_at": "2026-12-18T17:07:18.822929+00:00",
     "edge_type": "spread"
+  },
+  "Louisville Cardinals vs. Eastern Michigan Eagles|Eastern Michigan Eagles|spread": {
+    "captured_at": "2026-12-18T21:06:53.939210+00:00",
+    "edge_type": "spread"
   }
 }
