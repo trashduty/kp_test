@@ -8958,5 +8958,9 @@
   "St. Bonaventure Bonnies vs. Mercyhurst Lakers|under": {
     "captured_at": "2026-12-18T22:07:05.991562+00:00",
     "edge_type": "under"
+  },
+  "UCLA Bruins vs. Quinnipiac Bobcats|Quinnipiac Bobcats|spread": {
+    "captured_at": "2026-12-18T23:06:35.592271+00:00",
+    "edge_type": "spread"
   }
 }
