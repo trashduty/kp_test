@@ -8934,5 +8934,13 @@
   "Pacific Tigers vs. Southern Jaguars|under": {
     "captured_at": "2026-12-18T03:10:21.249517+00:00",
     "edge_type": "under"
+  },
+  "Stony Brook Seawolves vs. New Haven Chargers|New Haven Chargers|spread": {
+    "captured_at": "2026-12-18T05:08:47.909525+00:00",
+    "edge_type": "spread"
+  },
+  "Loyola (MD) Greyhounds vs. Fairleigh Dickinson Knights|under": {
+    "captured_at": "2026-12-18T05:08:47.910101+00:00",
+    "edge_type": "under"
   }
 }
