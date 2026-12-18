@@ -8942,5 +8942,9 @@
   "Loyola (MD) Greyhounds vs. Fairleigh Dickinson Knights|under": {
     "captured_at": "2026-12-18T05:08:47.910101+00:00",
     "edge_type": "under"
+  },
+  "Maryland Terrapins vs. South Carolina Gamecocks|South Carolina Gamecocks|spread": {
+    "captured_at": "2026-12-18T17:07:18.822929+00:00",
+    "edge_type": "spread"
   }
 }
