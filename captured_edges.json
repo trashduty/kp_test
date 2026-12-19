@@ -8970,5 +8970,13 @@
   "Missouri Tigers vs. Illinois Fighting Illini|Missouri Tigers|spread": {
     "captured_at": "2026-12-19T21:06:42.222518+00:00",
     "edge_type": "spread"
+  },
+  "Omaha Mavericks vs. Kent State Golden Flashes|Omaha Mavericks|spread": {
+    "captured_at": "2026-12-19T23:06:38.981763+00:00",
+    "edge_type": "spread"
+  },
+  "Arizona St Sun Devils vs. San Diego Toreros|San Diego Toreros|spread": {
+    "captured_at": "2026-12-19T23:06:38.981882+00:00",
+    "edge_type": "spread"
   }
 }
