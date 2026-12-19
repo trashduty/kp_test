@@ -8966,5 +8966,9 @@
   "South Dakota Coyotes vs. Chicago St Cougars|over": {
     "captured_at": "2026-12-19T02:10:01.688482+00:00",
     "edge_type": "over"
+  },
+  "Missouri Tigers vs. Illinois Fighting Illini|Missouri Tigers|spread": {
+    "captured_at": "2026-12-19T21:06:42.222518+00:00",
+    "edge_type": "spread"
   }
 }
