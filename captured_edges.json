@@ -8962,5 +8962,9 @@
   "UCLA Bruins vs. Quinnipiac Bobcats|Quinnipiac Bobcats|spread": {
     "captured_at": "2026-12-18T23:06:35.592271+00:00",
     "edge_type": "spread"
+  },
+  "South Dakota Coyotes vs. Chicago St Cougars|over": {
+    "captured_at": "2026-12-19T02:10:01.688482+00:00",
+    "edge_type": "over"
   }
 }
