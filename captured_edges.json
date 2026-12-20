@@ -9058,5 +9058,29 @@
   "Boston College Eagles vs. New Haven Chargers|under": {
     "captured_at": "2026-12-20T03:10:35.097636+00:00",
     "edge_type": "under"
+  },
+  "Air Force Falcons vs. Eastern Kentucky Colonels|Eastern Kentucky Colonels|spread": {
+    "captured_at": "2026-12-20T20:11:12.256808+00:00",
+    "edge_type": "spread"
+  },
+  "Air Force Falcons vs. Eastern Kentucky Colonels|under": {
+    "captured_at": "2026-12-20T20:11:12.256855+00:00",
+    "edge_type": "under"
+  },
+  "Michigan Wolverines vs. Detroit Mercy Titans|Detroit Mercy Titans|spread": {
+    "captured_at": "2026-12-20T20:11:12.257062+00:00",
+    "edge_type": "spread"
+  },
+  "Boise State Broncos vs. Santa Clara Broncos|Santa Clara Broncos|spread": {
+    "captured_at": "2026-12-20T20:11:12.257275+00:00",
+    "edge_type": "spread"
+  },
+  "Iowa State Cyclones vs. Northern Arizona Lumberjacks|Northern Arizona Lumberjacks|spread": {
+    "captured_at": "2026-12-20T20:11:12.257387+00:00",
+    "edge_type": "spread"
+  },
+  "Pepperdine Waves vs. Quinnipiac Bobcats|Quinnipiac Bobcats|spread": {
+    "captured_at": "2026-12-20T20:11:12.257668+00:00",
+    "edge_type": "spread"
   }
 }
