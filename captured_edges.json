@@ -9050,5 +9050,9 @@
   "Colgate Raiders vs. Siena Saints|Colgate Raiders|spread": {
     "captured_at": "2026-12-20T01:08:21.661885+00:00",
     "edge_type": "spread"
+  },
+  "New Hampshire Wildcats vs. Manhattan Jaspers|under": {
+    "captured_at": "2026-12-20T02:11:09.469907+00:00",
+    "edge_type": "under"
   }
 }
