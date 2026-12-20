@@ -9042,5 +9042,13 @@
   "Boston College Eagles vs. New Haven Chargers|New Haven Chargers|spread": {
     "captured_at": "2026-12-20T00:22:13.773413+00:00",
     "edge_type": "spread"
+  },
+  "CSU Fullerton Titans vs. Utah Tech Trailblazers|under": {
+    "captured_at": "2026-12-20T01:08:21.661313+00:00",
+    "edge_type": "under"
+  },
+  "Colgate Raiders vs. Siena Saints|Colgate Raiders|spread": {
+    "captured_at": "2026-12-20T01:08:21.661885+00:00",
+    "edge_type": "spread"
   }
 }
