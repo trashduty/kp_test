@@ -8978,5 +8978,69 @@
   "Arizona St Sun Devils vs. San Diego Toreros|San Diego Toreros|spread": {
     "captured_at": "2026-12-19T23:06:38.981882+00:00",
     "edge_type": "spread"
+  },
+  "New Hampshire Wildcats vs. Manhattan Jaspers|New Hampshire Wildcats|moneyline": {
+    "captured_at": "2026-12-20T00:22:13.770968+00:00",
+    "edge_type": "moneyline"
+  },
+  "Bryant Bulldogs vs. Delaware Blue Hens|Delaware Blue Hens|spread": {
+    "captured_at": "2026-12-20T00:22:13.771137+00:00",
+    "edge_type": "spread"
+  },
+  "Bryant Bulldogs vs. Delaware Blue Hens|Delaware Blue Hens|moneyline": {
+    "captured_at": "2026-12-20T00:22:13.771159+00:00",
+    "edge_type": "moneyline"
+  },
+  "UMass Lowell River Hawks vs. Boston Univ. Terriers|UMass Lowell River Hawks|moneyline": {
+    "captured_at": "2026-12-20T00:22:13.771345+00:00",
+    "edge_type": "moneyline"
+  },
+  "Robert Morris Colonials vs. Vermont Catamounts|Robert Morris Colonials|spread": {
+    "captured_at": "2026-12-20T00:22:13.771467+00:00",
+    "edge_type": "spread"
+  },
+  "Robert Morris Colonials vs. Vermont Catamounts|Robert Morris Colonials|moneyline": {
+    "captured_at": "2026-12-20T00:22:13.771489+00:00",
+    "edge_type": "moneyline"
+  },
+  "Robert Morris Colonials vs. Vermont Catamounts|over": {
+    "captured_at": "2026-12-20T00:22:13.771514+00:00",
+    "edge_type": "over"
+  },
+  "Duquesne Dukes vs. Niagara Purple Eagles|Niagara Purple Eagles|spread": {
+    "captured_at": "2026-12-20T00:22:13.771896+00:00",
+    "edge_type": "spread"
+  },
+  "Minnesota Golden Gophers vs. Alcorn St Braves|Alcorn St Braves|spread": {
+    "captured_at": "2026-12-20T00:22:13.771987+00:00",
+    "edge_type": "spread"
+  },
+  "Saint Louis Billikens vs. Jackson St Tigers|Jackson St Tigers|spread": {
+    "captured_at": "2026-12-20T00:22:13.772078+00:00",
+    "edge_type": "spread"
+  },
+  "Virginia Cavaliers vs. UConn Huskies|Virginia Cavaliers|spread": {
+    "captured_at": "2026-12-20T00:22:13.772133+00:00",
+    "edge_type": "spread"
+  },
+  "North Texas Mean Green vs. Bethune-Cookman Wildcats|Bethune-Cookman Wildcats|spread": {
+    "captured_at": "2026-12-20T00:22:13.772326+00:00",
+    "edge_type": "spread"
+  },
+  "Harvard Crimson vs. Northern Kentucky Norse|Harvard Crimson|moneyline": {
+    "captured_at": "2026-12-20T00:22:13.772414+00:00",
+    "edge_type": "moneyline"
+  },
+  "Tennessee Volunteers vs. Marist Red Foxes|Marist Red Foxes|spread": {
+    "captured_at": "2026-12-20T00:22:13.772470+00:00",
+    "edge_type": "spread"
+  },
+  "Nebraska Cornhuskers vs. Fairleigh Dickinson Knights|under": {
+    "captured_at": "2026-12-20T00:22:13.772599+00:00",
+    "edge_type": "under"
+  },
+  "Boston College Eagles vs. New Haven Chargers|New Haven Chargers|spread": {
+    "captured_at": "2026-12-20T00:22:13.773413+00:00",
+    "edge_type": "spread"
   }
 }
