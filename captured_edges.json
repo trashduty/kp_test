@@ -9082,5 +9082,29 @@
   "Pepperdine Waves vs. Quinnipiac Bobcats|Quinnipiac Bobcats|spread": {
     "captured_at": "2026-12-20T20:11:12.257668+00:00",
     "edge_type": "spread"
+  },
+  "UMKC Kangaroos vs. SIU-Edwardsville Cougars|UMKC Kangaroos|moneyline": {
+    "captured_at": "2026-12-20T21:07:54.469991+00:00",
+    "edge_type": "moneyline"
+  },
+  "Vanderbilt Commodores vs. Milwaukee Panthers|Milwaukee Panthers|spread": {
+    "captured_at": "2026-12-20T21:07:54.470318+00:00",
+    "edge_type": "spread"
+  },
+  "South Dakota St Jackrabbits vs. Green Bay Phoenix|Green Bay Phoenix|spread": {
+    "captured_at": "2026-12-20T21:07:54.471706+00:00",
+    "edge_type": "spread"
+  },
+  "North Carolina Tar Heels vs. The Citadel Bulldogs|under": {
+    "captured_at": "2026-12-20T21:07:54.471894+00:00",
+    "edge_type": "under"
+  },
+  "Kansas St Wildcats vs. Lindenwood Lions|Lindenwood Lions|spread": {
+    "captured_at": "2026-12-20T21:07:54.472016+00:00",
+    "edge_type": "spread"
+  },
+  "Arizona Wildcats vs. Northern Illinois Huskies|Northern Illinois Huskies|spread": {
+    "captured_at": "2026-12-20T21:07:54.472094+00:00",
+    "edge_type": "spread"
   }
 }
