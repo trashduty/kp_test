@@ -9278,5 +9278,21 @@
   "BYU Cougars vs. La Salle Explorers|La Salle Explorers|spread": {
     "captured_at": "2026-12-21T22:07:53.501032+00:00",
     "edge_type": "spread"
+  },
+  "Loyola Marymount Lions vs. Wyoming Cowboys|Loyola Marymount Lions|spread": {
+    "captured_at": "2026-12-21T23:08:07.669198+00:00",
+    "edge_type": "spread"
+  },
+  "Charleston Cougars vs. South Florida Bulls|South Florida Bulls|moneyline": {
+    "captured_at": "2026-12-21T23:08:07.669687+00:00",
+    "edge_type": "moneyline"
+  },
+  "Princeton Tigers vs. Temple Owls|Princeton Tigers|moneyline": {
+    "captured_at": "2026-12-21T23:08:07.669809+00:00",
+    "edge_type": "moneyline"
+  },
+  "Sacramento St Hornets vs. Pacific Tigers|Pacific Tigers|moneyline": {
+    "captured_at": "2026-12-21T23:08:07.670763+00:00",
+    "edge_type": "moneyline"
   }
 }
