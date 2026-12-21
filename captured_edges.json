@@ -9182,5 +9182,9 @@
   "UTEP Miners vs. Kent State Golden Flashes|Kent State Golden Flashes|spread": {
     "captured_at": "2026-12-21T14:09:06.950636+00:00",
     "edge_type": "spread"
+  },
+  "Kentucky Wildcats vs. Sacred Heart Pioneers|Sacred Heart Pioneers|spread": {
+    "captured_at": "2026-12-21T20:08:37.131712+00:00",
+    "edge_type": "spread"
   }
 }
