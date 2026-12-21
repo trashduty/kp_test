@@ -9186,5 +9186,89 @@
   "Kentucky Wildcats vs. Sacred Heart Pioneers|Sacred Heart Pioneers|spread": {
     "captured_at": "2026-12-21T20:08:37.131712+00:00",
     "edge_type": "spread"
+  },
+  "Ole Miss Rebels vs. Southern Miss Golden Eagles|Southern Miss Golden Eagles|spread": {
+    "captured_at": "2026-12-21T21:07:41.261360+00:00",
+    "edge_type": "spread"
+  },
+  "Wofford Terriers vs. Western Carolina Catamounts|over": {
+    "captured_at": "2026-12-21T21:07:41.261682+00:00",
+    "edge_type": "over"
+  },
+  "Villanova Wildcats vs. Providence Friars|Villanova Wildcats|moneyline": {
+    "captured_at": "2026-12-21T21:07:41.262248+00:00",
+    "edge_type": "moneyline"
+  },
+  "Villanova Wildcats vs. Providence Friars|under": {
+    "captured_at": "2026-12-21T21:07:41.262276+00:00",
+    "edge_type": "under"
+  },
+  "Miami (OH) RedHawks vs. Wright St Raiders|Wright St Raiders|spread": {
+    "captured_at": "2026-12-21T21:07:41.262437+00:00",
+    "edge_type": "spread"
+  },
+  "Princeton Tigers vs. Temple Owls|Princeton Tigers|spread": {
+    "captured_at": "2026-12-21T21:07:41.262566+00:00",
+    "edge_type": "spread"
+  },
+  "Cincinnati Bearcats vs. Marist Red Foxes|Marist Red Foxes|spread": {
+    "captured_at": "2026-12-21T21:07:41.262657+00:00",
+    "edge_type": "spread"
+  },
+  "Drake Bulldogs vs. Southern Illinois Salukis|over": {
+    "captured_at": "2026-12-21T21:07:41.262716+00:00",
+    "edge_type": "over"
+  },
+  "East Tennessee St Buccaneers vs. Furman Paladins|Furman Paladins|spread": {
+    "captured_at": "2026-12-21T21:07:41.262840+00:00",
+    "edge_type": "spread"
+  },
+  "Charleston Cougars vs. South Florida Bulls|South Florida Bulls|spread": {
+    "captured_at": "2026-12-21T21:07:41.262899+00:00",
+    "edge_type": "spread"
+  },
+  "San Jos\u00e9 St Spartans vs. UC San Diego Tritons|over": {
+    "captured_at": "2026-12-21T21:07:41.263224+00:00",
+    "edge_type": "over"
+  },
+  "Tennessee Tech Golden Eagles vs. Mercer Bears|under": {
+    "captured_at": "2026-12-21T21:07:41.263286+00:00",
+    "edge_type": "under"
+  },
+  "Wisconsin Badgers vs. Fort Wayne Mastodons|Fort Wayne Mastodons|spread": {
+    "captured_at": "2026-12-21T21:07:41.263447+00:00",
+    "edge_type": "spread"
+  },
+  "Memphis Tigers vs. Arkansas-Little Rock Trojans|Memphis Tigers|spread": {
+    "captured_at": "2026-12-21T21:07:41.263540+00:00",
+    "edge_type": "spread"
+  },
+  "DePaul Blue Demons vs. Canisius Golden Griffins|Canisius Golden Griffins|spread": {
+    "captured_at": "2026-12-21T21:07:41.263598+00:00",
+    "edge_type": "spread"
+  },
+  "SMU Mustangs vs. Oklahoma Sooners|over": {
+    "captured_at": "2026-12-21T21:07:41.263760+00:00",
+    "edge_type": "over"
+  },
+  "Saint Mary's Gaels vs. Harvard Crimson|Harvard Crimson|spread": {
+    "captured_at": "2026-12-21T21:07:41.263955+00:00",
+    "edge_type": "spread"
+  },
+  "Utah Utes vs. Southern Utah Thunderbirds|Southern Utah Thunderbirds|spread": {
+    "captured_at": "2026-12-21T21:07:41.264188+00:00",
+    "edge_type": "spread"
+  },
+  "Valparaiso Beacons vs. Evansville Purple Aces|Evansville Purple Aces|spread": {
+    "captured_at": "2026-12-21T21:07:41.264252+00:00",
+    "edge_type": "spread"
+  },
+  "Seattle Redhawks vs. UC Davis Aggies|UC Davis Aggies|spread": {
+    "captured_at": "2026-12-21T21:07:41.264414+00:00",
+    "edge_type": "spread"
+  },
+  "Tulane Green Wave vs. Western Kentucky Hilltoppers|Tulane Green Wave|spread": {
+    "captured_at": "2026-12-21T21:07:41.264768+00:00",
+    "edge_type": "spread"
   }
 }
