@@ -9154,5 +9154,17 @@
   "Incarnate Word Cardinals vs. New Orleans Privateers|New Orleans Privateers|spread": {
     "captured_at": "2026-12-21T00:27:06.779818+00:00",
     "edge_type": "spread"
+  },
+  "UT Rio Grande Valley Vaqueros vs. Lamar Cardinals|Lamar Cardinals|spread": {
+    "captured_at": "2026-12-21T01:13:35.041345+00:00",
+    "edge_type": "spread"
+  },
+  "Northwestern St Demons vs. SE Louisiana Lions|Northwestern St Demons|moneyline": {
+    "captured_at": "2026-12-21T01:13:35.041470+00:00",
+    "edge_type": "moneyline"
+  },
+  "Texas Longhorns vs. Prairie View Panthers|Prairie View Panthers|spread": {
+    "captured_at": "2026-12-21T01:13:35.041878+00:00",
+    "edge_type": "spread"
   }
 }
