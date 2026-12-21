@@ -9170,5 +9170,9 @@
   "Hofstra Pride vs. Bucknell Bison|Hofstra Pride|moneyline": {
     "captured_at": "2026-12-21T02:12:33.732722+00:00",
     "edge_type": "moneyline"
+  },
+  "West Virginia Mountaineers vs. South Carolina St Bulldogs|South Carolina St Bulldogs|spread": {
+    "captured_at": "2026-12-21T03:11:41.564015+00:00",
+    "edge_type": "spread"
   }
 }
