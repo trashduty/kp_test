@@ -9114,5 +9114,45 @@
   "Purdue Boilermakers vs. Cal Baptist Lancers|Cal Baptist Lancers|spread": {
     "captured_at": "2026-12-20T23:08:59.015357+00:00",
     "edge_type": "spread"
+  },
+  "Miami Hurricanes vs. South Carolina Upstate Spartans|South Carolina Upstate Spartans|spread": {
+    "captured_at": "2026-12-21T00:27:06.773848+00:00",
+    "edge_type": "spread"
+  },
+  "Notre Dame Fighting Irish vs. Le Moyne Dolphins|Le Moyne Dolphins|spread": {
+    "captured_at": "2026-12-21T00:27:06.774438+00:00",
+    "edge_type": "spread"
+  },
+  "UAB Blazers vs. UNC Asheville Bulldogs|UNC Asheville Bulldogs|spread": {
+    "captured_at": "2026-12-21T00:27:06.774859+00:00",
+    "edge_type": "spread"
+  },
+  "Virginia Tech Hokies vs. VMI Keydets|VMI Keydets|spread": {
+    "captured_at": "2026-12-21T00:27:06.775930+00:00",
+    "edge_type": "spread"
+  },
+  "High Point Panthers vs. Loyola (MD) Greyhounds|Loyola (MD) Greyhounds|spread": {
+    "captured_at": "2026-12-21T00:27:06.776931+00:00",
+    "edge_type": "spread"
+  },
+  "North Alabama Lions vs. West Florida Argonauts|North Alabama Lions|spread": {
+    "captured_at": "2026-12-21T00:27:06.777166+00:00",
+    "edge_type": "spread"
+  },
+  "North Alabama Lions vs. West Florida Argonauts|North Alabama Lions|moneyline": {
+    "captured_at": "2026-12-21T00:27:06.777208+00:00",
+    "edge_type": "moneyline"
+  },
+  "Florida Gators vs. Florida A&M Rattlers|Florida A&M Rattlers|spread": {
+    "captured_at": "2026-12-21T00:27:06.777683+00:00",
+    "edge_type": "spread"
+  },
+  "Incarnate Word Cardinals vs. New Orleans Privateers|over": {
+    "captured_at": "2026-12-21T00:27:06.779704+00:00",
+    "edge_type": "over"
+  },
+  "Incarnate Word Cardinals vs. New Orleans Privateers|New Orleans Privateers|spread": {
+    "captured_at": "2026-12-21T00:27:06.779818+00:00",
+    "edge_type": "spread"
   }
 }
