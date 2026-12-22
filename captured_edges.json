@@ -9370,5 +9370,21 @@
   "IUPUI Jaguars vs. Charleston Southern Buccaneers|Charleston Southern Buccaneers|spread": {
     "captured_at": "2026-12-22T03:10:13.323671+00:00",
     "edge_type": "spread"
+  },
+  "Pennsylvania Quakers vs. American Eagles|Pennsylvania Quakers|moneyline": {
+    "captured_at": "2026-12-22T04:09:54.865404+00:00",
+    "edge_type": "moneyline"
+  },
+  "San Diego St Aztecs vs. LIU Sharks|LIU Sharks|spread": {
+    "captured_at": "2026-12-22T04:09:54.865777+00:00",
+    "edge_type": "spread"
+  },
+  "Drexel Dragons vs. Norfolk St Spartans|Drexel Dragons|spread": {
+    "captured_at": "2026-12-22T04:09:54.866173+00:00",
+    "edge_type": "spread"
+  },
+  "Missouri Tigers vs. Chicago St Cougars|Chicago St Cougars|spread": {
+    "captured_at": "2026-12-22T04:09:54.867889+00:00",
+    "edge_type": "spread"
   }
 }
