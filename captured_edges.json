@@ -9398,5 +9398,17 @@
   "Radford Highlanders vs. Elon Phoenix|Radford Highlanders|moneyline": {
     "captured_at": "2026-12-22T06:15:04.326555+00:00",
     "edge_type": "moneyline"
+  },
+  "Wagner Seahawks vs. NJIT Highlanders|Wagner Seahawks|moneyline": {
+    "captured_at": "2026-12-22T21:07:14.538732+00:00",
+    "edge_type": "moneyline"
+  },
+  "Seton Hall Pirates vs. St. John's Red Storm|Seton Hall Pirates|spread": {
+    "captured_at": "2026-12-22T21:07:14.539406+00:00",
+    "edge_type": "spread"
+  },
+  "Arizona St Sun Devils vs. Idaho Vandals|Idaho Vandals|spread": {
+    "captured_at": "2026-12-22T21:07:14.539535+00:00",
+    "edge_type": "spread"
   }
 }
