@@ -9294,5 +9294,81 @@
   "Sacramento St Hornets vs. Pacific Tigers|Pacific Tigers|moneyline": {
     "captured_at": "2026-12-21T23:08:07.670763+00:00",
     "edge_type": "moneyline"
+  },
+  "New Hampshire Wildcats vs. Fairfield Stags|New Hampshire Wildcats|spread": {
+    "captured_at": "2026-12-22T03:10:13.317746+00:00",
+    "edge_type": "spread"
+  },
+  "NC State Wolfpack vs. Alabama A&M Bulldogs|over": {
+    "captured_at": "2026-12-22T03:10:13.318087+00:00",
+    "edge_type": "over"
+  },
+  "NC State Wolfpack vs. Alabama A&M Bulldogs|Alabama A&M Bulldogs|spread": {
+    "captured_at": "2026-12-22T03:10:13.318175+00:00",
+    "edge_type": "spread"
+  },
+  "Louisiana Tech Bulldogs vs. Jackson St Tigers|Jackson St Tigers|spread": {
+    "captured_at": "2026-12-22T03:10:13.318671+00:00",
+    "edge_type": "spread"
+  },
+  "Syracuse Orange vs. Binghamton Bearcats|Binghamton Bearcats|spread": {
+    "captured_at": "2026-12-22T03:10:13.318847+00:00",
+    "edge_type": "spread"
+  },
+  "Ohio State Buckeyes vs. Miss Valley St Delta Devils|Miss Valley St Delta Devils|spread": {
+    "captured_at": "2026-12-22T03:10:13.319223+00:00",
+    "edge_type": "spread"
+  },
+  "Liberty Flames vs. Maryland-Eastern Shore Hawks|Maryland-Eastern Shore Hawks|spread": {
+    "captured_at": "2026-12-22T03:10:13.319540+00:00",
+    "edge_type": "spread"
+  },
+  "Florida St Seminoles vs. Bethune-Cookman Wildcats|Bethune-Cookman Wildcats|spread": {
+    "captured_at": "2026-12-22T03:10:13.319887+00:00",
+    "edge_type": "spread"
+  },
+  "Drexel Dragons vs. Norfolk St Spartans|Drexel Dragons|moneyline": {
+    "captured_at": "2026-12-22T03:10:13.319962+00:00",
+    "edge_type": "moneyline"
+  },
+  "Indiana Hoosiers vs. Fairleigh Dickinson Knights|under": {
+    "captured_at": "2026-12-22T03:10:13.320793+00:00",
+    "edge_type": "under"
+  },
+  "Indiana Hoosiers vs. Fairleigh Dickinson Knights|Fairleigh Dickinson Knights|spread": {
+    "captured_at": "2026-12-22T03:10:13.320904+00:00",
+    "edge_type": "spread"
+  },
+  "VCU Rams vs. Morgan St Bears|Morgan St Bears|spread": {
+    "captured_at": "2026-12-22T03:10:13.321246+00:00",
+    "edge_type": "spread"
+  },
+  "Boston College Eagles vs. Stonehill Skyhawks|Stonehill Skyhawks|spread": {
+    "captured_at": "2026-12-22T03:10:13.321786+00:00",
+    "edge_type": "spread"
+  },
+  "Auburn Tigers vs. Lehigh Mountain Hawks|Lehigh Mountain Hawks|spread": {
+    "captured_at": "2026-12-22T03:10:13.322688+00:00",
+    "edge_type": "spread"
+  },
+  "Hawai'i Rainbow Warriors vs. Alabama St Hornets|Hawai'i Rainbow Warriors|spread": {
+    "captured_at": "2026-12-22T03:10:13.323364+00:00",
+    "edge_type": "spread"
+  },
+  "Hawai'i Rainbow Warriors vs. Alabama St Hornets|Hawai'i Rainbow Warriors|moneyline": {
+    "captured_at": "2026-12-22T03:10:13.323394+00:00",
+    "edge_type": "moneyline"
+  },
+  "Hawai'i Rainbow Warriors vs. Alabama St Hornets|under": {
+    "captured_at": "2026-12-22T03:10:13.323425+00:00",
+    "edge_type": "under"
+  },
+  "IUPUI Jaguars vs. Charleston Southern Buccaneers|under": {
+    "captured_at": "2026-12-22T03:10:13.323608+00:00",
+    "edge_type": "under"
+  },
+  "IUPUI Jaguars vs. Charleston Southern Buccaneers|Charleston Southern Buccaneers|spread": {
+    "captured_at": "2026-12-22T03:10:13.323671+00:00",
+    "edge_type": "spread"
   }
 }
