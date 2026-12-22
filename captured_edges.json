@@ -9386,5 +9386,13 @@
   "Missouri Tigers vs. Chicago St Cougars|Chicago St Cougars|spread": {
     "captured_at": "2026-12-22T04:09:54.867889+00:00",
     "edge_type": "spread"
+  },
+  "Pennsylvania Quakers vs. American Eagles|over": {
+    "captured_at": "2026-12-22T05:09:06.979481+00:00",
+    "edge_type": "over"
+  },
+  "Hawai'i Rainbow Warriors vs. Alabama St Hornets|Alabama St Hornets|spread": {
+    "captured_at": "2026-12-22T05:09:06.982298+00:00",
+    "edge_type": "spread"
   }
 }
