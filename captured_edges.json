@@ -9414,5 +9414,17 @@
   "Wagner Seahawks vs. NJIT Highlanders|under": {
     "captured_at": "2026-12-22T22:07:44.694575+00:00",
     "edge_type": "under"
+  },
+  "Florida St Seminoles vs. Syracuse Orange|Syracuse Orange|spread": {
+    "captured_at": "2026-12-24T18:10:13.146909+00:00",
+    "edge_type": "spread"
+  },
+  "Florida St Seminoles vs. Syracuse Orange|Syracuse Orange|moneyline": {
+    "captured_at": "2026-12-24T18:10:13.146955+00:00",
+    "edge_type": "moneyline"
+  },
+  "Miami Hurricanes vs. NC State Wolfpack|NC State Wolfpack|spread": {
+    "captured_at": "2026-12-24T18:10:13.147154+00:00",
+    "edge_type": "spread"
   }
 }
