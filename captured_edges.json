@@ -9426,5 +9426,9 @@
   "Miami Hurricanes vs. NC State Wolfpack|NC State Wolfpack|spread": {
     "captured_at": "2026-12-24T18:10:13.147154+00:00",
     "edge_type": "spread"
+  },
+  "Washington Huskies vs. Cornell Big Red|Cornell Big Red|spread": {
+    "captured_at": "2026-12-26T22:07:03.750662+00:00",
+    "edge_type": "spread"
   }
 }
