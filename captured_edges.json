@@ -9438,5 +9438,13 @@
   "Arizona Wildcats vs. Incarnate Word Cardinals|Incarnate Word Cardinals|spread": {
     "captured_at": "2026-12-27T01:08:41.278497+00:00",
     "edge_type": "spread"
+  },
+  "Ole Miss Rebels vs. Jackson St Tigers|Jackson St Tigers|spread": {
+    "captured_at": "2026-12-27T03:10:40.940259+00:00",
+    "edge_type": "spread"
+  },
+  "Tarleton State Texans vs. West Florida Argonauts|Tarleton State Texans|spread": {
+    "captured_at": "2026-12-27T03:10:40.940695+00:00",
+    "edge_type": "spread"
   }
 }
