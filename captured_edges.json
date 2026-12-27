@@ -9430,5 +9430,13 @@
   "Washington Huskies vs. Cornell Big Red|Cornell Big Red|spread": {
     "captured_at": "2026-12-26T22:07:03.750662+00:00",
     "edge_type": "spread"
+  },
+  "Old Dominion Monarchs vs. Charleston Southern Buccaneers|Charleston Southern Buccaneers|spread": {
+    "captured_at": "2026-12-27T01:08:41.278003+00:00",
+    "edge_type": "spread"
+  },
+  "Arizona Wildcats vs. Incarnate Word Cardinals|Incarnate Word Cardinals|spread": {
+    "captured_at": "2026-12-27T01:08:41.278497+00:00",
+    "edge_type": "spread"
   }
 }
