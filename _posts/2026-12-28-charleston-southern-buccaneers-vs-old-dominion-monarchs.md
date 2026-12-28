@@ -11,8 +11,8 @@ categories: [basketball, preview]
 
 <div class="betting-lines">
   <h3>Betting Lines</h3>
-  <p><strong>Spread:</strong> Old Dominion Monarchs -14.5</p>
-  <p><strong>Moneyline:</strong> Charleston Southern Buccaneers (+900) | Old Dominion Monarchs (-2000)</p>
+  <p><strong>Spread:</strong> Old Dominion Monarchs -12.5</p>
+  <p><strong>Moneyline:</strong> Charleston Southern Buccaneers (+650) | Old Dominion Monarchs (-1000)</p>
   <p><strong>Total:</strong> 144.5</p>
 </div>
 
@@ -24,17 +24,17 @@ categories: [basketball, preview]
 All that being said, here's how our model prices this game.
 
 ### Spread
-- **Charleston Southern Buccaneers**: 14.5, Edge For Covering Spread: -0.9%
-- **Old Dominion Monarchs**: -14.5, Edge For Covering Spread: -3.8%
+- **Charleston Southern Buccaneers**: 12.5, Edge For Covering Spread: -2.4%
+- **Old Dominion Monarchs**: -12.5, Edge For Covering Spread: -2.4%
 
 ### Moneyline
-- **Charleston Southern Buccaneers Win Probability**: 11.1%, Moneyline Edge: **1.1%**
-- **Old Dominion Monarchs Win Probability**: 88.9%, Moneyline Edge: -6.3%
+- **Charleston Southern Buccaneers Win Probability**: 12.7%, Moneyline Edge: -0.6%
+- **Old Dominion Monarchs Win Probability**: 87.3%, Moneyline Edge: -3.6%
 
 ### Total
 - **Predicted Total**: 144.5
-- Edge For Covering The Over: -3.1%
-- Edge For Covering The Under: -1.9%
+- Edge For Covering The Over: -2.4%
+- Edge For Covering The Under: -2.4%
 
 ---
 
@@ -42,10 +42,10 @@ To see predictions for spreads, moneylines, and totals for every D1 men's colleg
 
 ### Game Analysis & Betting Breakdown
 #### Setting the Stage
-When Charleston Southern Buccaneers (15-17) travels to face Old Dominion Monarchs (12-21) at Chartway Arena, we're looking at a matchup between two programs with similar profiles in the national landscape. The early betting action has shaped into Old Dominion Monarchs favored by 14.5 points, with the total sitting at 144.5. These numbers tell us a story, but let's dig deeper into what's really happening on the court.
+When Charleston Southern Buccaneers (15-17) travels to face Old Dominion Monarchs (12-21) at Chartway Arena, we're looking at a matchup between two programs with similar profiles in the national landscape. The early betting action has shaped into Old Dominion Monarchs favored by 12.5 points, with the total sitting at 144.5. These numbers tell us a story, but let's dig deeper into what's really happening on the court.
 
 #### Breaking Down the Spread
-The 14.5-point spread screams mismatch. The books are asking Charleston Southern Buccaneers to hang within two possessions, which based on the profiles, requires Old Dominion Monarchs to play below their standard. The total of 144.5 sits right around league average, indicating a standard pace without extreme scoring expectations either way. 
+The 12.5-point spread screams mismatch. The books are asking Charleston Southern Buccaneers to hang within two possessions, which based on the profiles, requires Old Dominion Monarchs to play below their standard. The total of 144.5 sits right around league average, indicating a standard pace without extreme scoring expectations either way. 
 
 #### Offensive Firepower
 **Charleston Southern Buccaneers** bring an offensive efficiency of 107.64 (ranked #192 nationally). Scoring has been a struggle, and they'll need their best offensive showing to hit their number. Their 35.6% three-point shooting is serviceable but won't scare anyone. 

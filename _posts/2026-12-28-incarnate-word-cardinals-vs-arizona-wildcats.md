@@ -11,8 +11,8 @@ categories: [basketball, preview]
 
 <div class="betting-lines">
   <h3>Betting Lines</h3>
-  <p><strong>Spread:</strong> Arizona Wildcats -38.5</p>
-  <p><strong>Moneyline:</strong> Incarnate Word Cardinals (N/A) | Arizona Wildcats (N/A)</p>
+  <p><strong>Spread:</strong> Arizona Wildcats -36.5</p>
+  <p><strong>Moneyline:</strong> Incarnate Word Cardinals (+9000) | Arizona Wildcats (-50000)</p>
   <p><strong>Total:</strong> 148.5</p>
 </div>
 
@@ -24,17 +24,17 @@ categories: [basketball, preview]
 All that being said, here's how our model prices this game.
 
 ### Spread
-- **Incarnate Word Cardinals**: 38.5, Edge For Covering Spread: **0.8%**
-- **Arizona Wildcats**: -38.5, Edge For Covering Spread: -5.6%
+- **Incarnate Word Cardinals**: 36.5, Edge For Covering Spread: -2.4%
+- **Arizona Wildcats**: -36.5, Edge For Covering Spread: -2.4%
 
 ### Moneyline
-- **Incarnate Word Cardinals Win Probability**: N/A, Moneyline Edge: 0.0%
-- **Arizona Wildcats Win Probability**: N/A, Moneyline Edge: 0.0%
+- **Incarnate Word Cardinals Win Probability**: 0.6%, Moneyline Edge: -0.5%
+- **Arizona Wildcats Win Probability**: 99.4%, Moneyline Edge: -0.4%
 
 ### Total
-- **Predicted Total**: 150.0
-- Edge For Covering The Over: -0.1%
-- Edge For Covering The Under: -4.6%
+- **Predicted Total**: 151.5
+- Edge For Covering The Over: -2.4%
+- Edge For Covering The Under: -2.4%
 
 ---
 
@@ -42,10 +42,10 @@ To see predictions for spreads, moneylines, and totals for every D1 men's colleg
 
 ### Game Analysis & Betting Breakdown
 #### Setting the Stage
-Arizona Wildcats (36-3) hosts Incarnate Word Cardinals (12-19) at McKale Memorial Center in a game where the home team finds itself as the underdog in their own building. The early betting action has shaped into Arizona Wildcats favored by 38.5 points, with the total sitting at 148.5. These numbers tell us a story, but let's dig deeper into what's really happening on the court.
+Arizona Wildcats (36-3) hosts Incarnate Word Cardinals (12-19) at McKale Memorial Center in a game where the home team finds itself as the underdog in their own building. The early betting action has shaped into Arizona Wildcats favored by 36.5 points, with the total sitting at 148.5. These numbers tell us a story, but let's dig deeper into what's really happening on the court.
 
 #### Breaking Down the Spread
-The 38.5-point spread screams mismatch. The books are asking Incarnate Word Cardinals to hang within two possessions, which based on the profiles, requires Arizona Wildcats to play below their standard. The total of 148.5 sits right around league average, indicating a standard pace without extreme scoring expectations either way. 
+The 36.5-point spread screams mismatch. The books are asking Incarnate Word Cardinals to hang within two possessions, which based on the profiles, requires Arizona Wildcats to play below their standard. The total of 148.5 sits right around league average, indicating a standard pace without extreme scoring expectations either way. 
 
 #### Offensive Firepower
 **Incarnate Word Cardinals** bring an offensive efficiency of 107.55 (ranked #195 nationally). Scoring has been a struggle, and they'll need their best offensive showing to hit their number. The three-ball has been a weapon, connecting at 36.1% from deep. They'll look to stretch the floor and create driving lanes through that perimeter threat. 

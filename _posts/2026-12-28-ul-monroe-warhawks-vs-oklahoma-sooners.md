@@ -11,8 +11,8 @@ categories: [basketball, preview]
 
 <div class="betting-lines">
   <h3>Betting Lines</h3>
-  <p><strong>Spread:</strong> Oklahoma Sooners -25.5</p>
-  <p><strong>Moneyline:</strong> UL Monroe Warhawks (N/A) | Oklahoma Sooners (N/A)</p>
+  <p><strong>Spread:</strong> Oklahoma Sooners -27.5</p>
+  <p><strong>Moneyline:</strong> UL Monroe Warhawks (+3500) | Oklahoma Sooners (-15000)</p>
   <p><strong>Total:</strong> 144.5</p>
 </div>
 
@@ -24,17 +24,17 @@ categories: [basketball, preview]
 All that being said, here's how our model prices this game.
 
 ### Spread
-- **UL Monroe Warhawks**: 25.5, Edge For Covering Spread: **2.7%**
-- **Oklahoma Sooners**: -25.5, Edge For Covering Spread: -7.4%
+- **UL Monroe Warhawks**: 27.5, Edge For Covering Spread: **6.0%**
+- **Oklahoma Sooners**: -27.5, Edge For Covering Spread: -10.7%
 
 ### Moneyline
-- **UL Monroe Warhawks Win Probability**: N/A, Moneyline Edge: 0.0%
-- **Oklahoma Sooners Win Probability**: N/A, Moneyline Edge: 0.0%
+- **UL Monroe Warhawks Win Probability**: 2.9%, Moneyline Edge: **0.1%**
+- **Oklahoma Sooners Win Probability**: 97.1%, Moneyline Edge: -2.2%
 
 ### Total
-- **Predicted Total**: 144.0
-- Edge For Covering The Over: -3.1%
-- Edge For Covering The Under: -1.6%
+- **Predicted Total**: 143.5
+- Edge For Covering The Over: -1.5%
+- Edge For Covering The Under: -3.3%
 
 ---
 
@@ -42,10 +42,10 @@ To see predictions for spreads, moneylines, and totals for every D1 men's colleg
 
 ### Game Analysis & Betting Breakdown
 #### Setting the Stage
-Oklahoma Sooners (21-16) hosts UL Monroe Warhawks (4-28) at Lloyd Noble Center in a game where the home team finds itself as the underdog in their own building. The early betting action has shaped into Oklahoma Sooners favored by 25.5 points, with the total sitting at 144.5. These numbers tell us a story, but let's dig deeper into what's really happening on the court.
+Oklahoma Sooners (21-16) hosts UL Monroe Warhawks (4-28) at Lloyd Noble Center in a game where the home team finds itself as the underdog in their own building. The early betting action has shaped into Oklahoma Sooners favored by 27.5 points, with the total sitting at 144.5. These numbers tell us a story, but let's dig deeper into what's really happening on the court.
 
 #### Breaking Down the Spread
-The 25.5-point spread screams mismatch. The books are asking UL Monroe Warhawks to hang within two possessions, which based on the profiles, requires Oklahoma Sooners to play below their standard. The total of 144.5 sits right around league average, indicating a standard pace without extreme scoring expectations either way. 
+The 27.5-point spread screams mismatch. The books are asking UL Monroe Warhawks to hang within two possessions, which based on the profiles, requires Oklahoma Sooners to play below their standard. The total of 144.5 sits right around league average, indicating a standard pace without extreme scoring expectations either way. 
 
 #### Offensive Firepower
 **UL Monroe Warhawks** bring an offensive efficiency of 100.48 (ranked #321 nationally). Scoring has been a struggle, and they'll need their best offensive showing to hit their number. Their 32.2% three-point shooting is serviceable but won't scare anyone. 

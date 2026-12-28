@@ -12,7 +12,7 @@ categories: [basketball, preview]
 <div class="betting-lines">
   <h3>Betting Lines</h3>
   <p><strong>Spread:</strong> Texas Tech Red Raiders -36.5</p>
-  <p><strong>Moneyline:</strong> Miss Valley St Delta Devils (N/A) | Texas Tech Red Raiders (N/A)</p>
+  <p><strong>Moneyline:</strong> Miss Valley St Delta Devils (+20000) | Texas Tech Red Raiders (-100000)</p>
   <p><strong>Total:</strong> 135.5</p>
 </div>
 
@@ -28,13 +28,13 @@ All that being said, here's how our model prices this game.
 - **Texas Tech Red Raiders**: -36.5, Edge For Covering Spread: -9.3%
 
 ### Moneyline
-- **Miss Valley St Delta Devils Win Probability**: N/A, Moneyline Edge: 0.0%
-- **Texas Tech Red Raiders Win Probability**: N/A, Moneyline Edge: 0.0%
+- **Miss Valley St Delta Devils Win Probability**: 0.4%, Moneyline Edge: -0.1%
+- **Texas Tech Red Raiders Win Probability**: 99.6%, Moneyline Edge: -0.3%
 
 ### Total
-- **Predicted Total**: 134.5
-- Edge For Covering The Over: -2.5%
-- Edge For Covering The Under: -2.2%
+- **Predicted Total**: 133.5
+- Edge For Covering The Over: -2.4%
+- Edge For Covering The Under: -2.4%
 
 ---
 

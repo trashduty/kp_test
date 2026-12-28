@@ -11,8 +11,8 @@ categories: [basketball, preview]
 
 <div class="betting-lines">
   <h3>Betting Lines</h3>
-  <p><strong>Spread:</strong> Kentucky Wildcats -31.5</p>
-  <p><strong>Moneyline:</strong> Gardner-Webb Bulldogs (N/A) | Kentucky Wildcats (N/A)</p>
+  <p><strong>Spread:</strong> Kentucky Wildcats -30.5</p>
+  <p><strong>Moneyline:</strong> Gardner-Webb Bulldogs (+9000) | Kentucky Wildcats (-50000)</p>
   <p><strong>Total:</strong> 148.5</p>
 </div>
 
@@ -24,17 +24,17 @@ categories: [basketball, preview]
 All that being said, here's how our model prices this game.
 
 ### Spread
-- **Gardner-Webb Bulldogs**: 31.5, Edge For Covering Spread: -0.8%
-- **Kentucky Wildcats**: -31.5, Edge For Covering Spread: -4.0%
+- **Gardner-Webb Bulldogs**: 30.5, Edge For Covering Spread: -2.4%
+- **Kentucky Wildcats**: -30.5, Edge For Covering Spread: -2.4%
 
 ### Moneyline
-- **Gardner-Webb Bulldogs Win Probability**: N/A, Moneyline Edge: 0.0%
-- **Kentucky Wildcats Win Probability**: N/A, Moneyline Edge: 0.0%
+- **Gardner-Webb Bulldogs Win Probability**: 1.0%, Moneyline Edge: -0.1%
+- **Kentucky Wildcats Win Probability**: 99.0%, Moneyline Edge: -0.8%
 
 ### Total
-- **Predicted Total**: 148.5
-- Edge For Covering The Over: -2.4%
-- Edge For Covering The Under: -2.4%
+- **Predicted Total**: 147.0
+- Edge For Covering The Over: -1.6%
+- Edge For Covering The Under: -3.1%
 
 ---
 
@@ -42,10 +42,10 @@ To see predictions for spreads, moneylines, and totals for every D1 men's colleg
 
 ### Game Analysis & Betting Breakdown
 #### Setting the Stage
-Kentucky Wildcats (22-14) hosts Gardner-Webb Bulldogs (4-29) at Rupp Arena in a game where the home team finds itself as the underdog in their own building. The early betting action has shaped into Kentucky Wildcats favored by 31.5 points, with the total sitting at 148.5. These numbers tell us a story, but let's dig deeper into what's really happening on the court.
+Kentucky Wildcats (22-14) hosts Gardner-Webb Bulldogs (4-29) at Rupp Arena in a game where the home team finds itself as the underdog in their own building. The early betting action has shaped into Kentucky Wildcats favored by 30.5 points, with the total sitting at 148.5. These numbers tell us a story, but let's dig deeper into what's really happening on the court.
 
 #### Breaking Down the Spread
-The 31.5-point spread screams mismatch. The books are asking Gardner-Webb Bulldogs to hang within two possessions, which based on the profiles, requires Kentucky Wildcats to play below their standard. The total of 148.5 sits right around league average, indicating a standard pace without extreme scoring expectations either way. 
+The 30.5-point spread screams mismatch. The books are asking Gardner-Webb Bulldogs to hang within two possessions, which based on the profiles, requires Kentucky Wildcats to play below their standard. The total of 148.5 sits right around league average, indicating a standard pace without extreme scoring expectations either way. 
 
 #### Offensive Firepower
 **Gardner-Webb Bulldogs** bring an offensive efficiency of 93.55 (ranked #360 nationally). Scoring has been a struggle, and they'll need their best offensive showing to hit their number. At 31.0% from three, they can't rely on the arc. Expect a paint-focused attack. 

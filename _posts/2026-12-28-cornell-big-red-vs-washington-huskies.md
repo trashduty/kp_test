@@ -11,8 +11,8 @@ categories: [basketball, preview]
 
 <div class="betting-lines">
   <h3>Betting Lines</h3>
-  <p><strong>Spread:</strong> Washington Huskies -13.5</p>
-  <p><strong>Moneyline:</strong> Cornell Big Red (+600) | Washington Huskies (-1000)</p>
+  <p><strong>Spread:</strong> Washington Huskies -14.5</p>
+  <p><strong>Moneyline:</strong> Cornell Big Red (+755) | Washington Huskies (-1225)</p>
   <p><strong>Total:</strong> 160.5</p>
 </div>
 
@@ -24,15 +24,15 @@ categories: [basketball, preview]
 All that being said, here's how our model prices this game.
 
 ### Spread
-- **Cornell Big Red**: 13.5, Edge For Covering Spread: -0.8%
-- **Washington Huskies**: -13.5, Edge For Covering Spread: -4.0%
+- **Cornell Big Red**: 14.5, Edge For Covering Spread: **0.8%**
+- **Washington Huskies**: -14.5, Edge For Covering Spread: -5.6%
 
 ### Moneyline
-- **Cornell Big Red Win Probability**: 14.3%, Moneyline Edge: **0.0%**
-- **Washington Huskies Win Probability**: 85.7%, Moneyline Edge: -5.2%
+- **Cornell Big Red Win Probability**: 13.1%, Moneyline Edge: **1.4%**
+- **Washington Huskies Win Probability**: 86.9%, Moneyline Edge: -5.6%
 
 ### Total
-- **Predicted Total**: 160.5
+- **Predicted Total**: 159.5
 - Edge For Covering The Over: -2.4%
 - Edge For Covering The Under: -2.4%
 
@@ -42,10 +42,10 @@ To see predictions for spreads, moneylines, and totals for every D1 men's colleg
 
 ### Game Analysis & Betting Breakdown
 #### Setting the Stage
-Washington Huskies (16-17) hosts Cornell Big Red (15-13) at Alaska Airlines Arena in a game where the home team finds itself as the underdog in their own building. The early betting action has shaped into Washington Huskies favored by 13.5 points, with the total sitting at 160.5. These numbers tell us a story, but let's dig deeper into what's really happening on the court.
+Washington Huskies (16-17) hosts Cornell Big Red (15-13) at Alaska Airlines Arena in a game where the home team finds itself as the underdog in their own building. The early betting action has shaped into Washington Huskies favored by 14.5 points, with the total sitting at 160.5. These numbers tell us a story, but let's dig deeper into what's really happening on the court.
 
 #### Breaking Down the Spread
-The 13.5-point spread screams mismatch. The books are asking Cornell Big Red to hang within two possessions, which based on the profiles, requires Washington Huskies to play below their standard. The total of 160.5 points to a track meet. The books are anticipating fireworks with both teams getting their shots up. 
+The 14.5-point spread screams mismatch. The books are asking Cornell Big Red to hang within two possessions, which based on the profiles, requires Washington Huskies to play below their standard. The total of 160.5 points to a track meet. The books are anticipating fireworks with both teams getting their shots up. 
 
 #### Offensive Firepower
 **Cornell Big Red** bring an offensive efficiency of 119.52 (ranked #18 nationally). This is an elite offense that can score in multiple ways. The three-ball has been a weapon, connecting at 38.3% from deep. They'll look to stretch the floor and create driving lanes through that perimeter threat. 

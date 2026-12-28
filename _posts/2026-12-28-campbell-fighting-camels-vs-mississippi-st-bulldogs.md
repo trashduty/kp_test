@@ -11,8 +11,8 @@ categories: [basketball, preview]
 
 <div class="betting-lines">
   <h3>Betting Lines</h3>
-  <p><strong>Spread:</strong> Mississippi St Bulldogs -16.5</p>
-  <p><strong>Moneyline:</strong> Campbell Fighting Camels (+950) | Mississippi St Bulldogs (-2500)</p>
+  <p><strong>Spread:</strong> Mississippi St Bulldogs -18.5</p>
+  <p><strong>Moneyline:</strong> Campbell Fighting Camels (+1280) | Mississippi St Bulldogs (-3000)</p>
   <p><strong>Total:</strong> 154.5</p>
 </div>
 
@@ -24,12 +24,12 @@ categories: [basketball, preview]
 All that being said, here's how our model prices this game.
 
 ### Spread
-- **Campbell Fighting Camels**: 16.5, Edge For Covering Spread: -1.2%
-- **Mississippi St Bulldogs**: -16.5, Edge For Covering Spread: -4.0%
+- **Campbell Fighting Camels**: 18.5, Edge For Covering Spread: **2.4%**
+- **Mississippi St Bulldogs**: -18.5, Edge For Covering Spread: -7.2%
 
 ### Moneyline
-- **Campbell Fighting Camels Win Probability**: 9.0%, Moneyline Edge: -0.5%
-- **Mississippi St Bulldogs Win Probability**: 91.0%, Moneyline Edge: -5.2%
+- **Campbell Fighting Camels Win Probability**: 7.9%, Moneyline Edge: **0.7%**
+- **Mississippi St Bulldogs Win Probability**: 92.1%, Moneyline Edge: -4.7%
 
 ### Total
 - **Predicted Total**: 152.5
@@ -42,10 +42,10 @@ To see predictions for spreads, moneylines, and totals for every D1 men's colleg
 
 ### Game Analysis & Betting Breakdown
 #### Setting the Stage
-Mississippi St Bulldogs (13-19) hosts Campbell Fighting Camels (16-18) at Humphrey Coliseum in a game where the home team finds itself as the underdog in their own building. The early betting action has shaped into Mississippi St Bulldogs favored by 16.5 points, with the total sitting at 154.5. These numbers tell us a story, but let's dig deeper into what's really happening on the court.
+Mississippi St Bulldogs (13-19) hosts Campbell Fighting Camels (16-18) at Humphrey Coliseum in a game where the home team finds itself as the underdog in their own building. The early betting action has shaped into Mississippi St Bulldogs favored by 18.5 points, with the total sitting at 154.5. These numbers tell us a story, but let's dig deeper into what's really happening on the court.
 
 #### Breaking Down the Spread
-The 16.5-point spread screams mismatch. The books are asking Campbell Fighting Camels to hang within two possessions, which based on the profiles, requires Mississippi St Bulldogs to play below their standard. The total of 154.5 points to a track meet. The books are anticipating fireworks with both teams getting their shots up. 
+The 18.5-point spread screams mismatch. The books are asking Campbell Fighting Camels to hang within two possessions, which based on the profiles, requires Mississippi St Bulldogs to play below their standard. The total of 154.5 points to a track meet. The books are anticipating fireworks with both teams getting their shots up. 
 
 #### Offensive Firepower
 **Campbell Fighting Camels** bring an offensive efficiency of 108.47 (ranked #175 nationally). Scoring has been a struggle, and they'll need their best offensive showing to hit their number. Their 32.3% three-point shooting is serviceable but won't scare anyone. 

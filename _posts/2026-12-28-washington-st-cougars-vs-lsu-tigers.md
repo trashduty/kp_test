@@ -11,8 +11,8 @@ categories: [basketball, preview]
 
 <div class="betting-lines">
   <h3>Betting Lines</h3>
-  <p><strong>Spread:</strong> LSU Tigers -20.0</p>
-  <p><strong>Moneyline:</strong> Washington St Cougars (N/A) | LSU Tigers (N/A)</p>
+  <p><strong>Spread:</strong> LSU Tigers -20.5</p>
+  <p><strong>Moneyline:</strong> Washington St Cougars (+1600) | LSU Tigers (-4500)</p>
   <p><strong>Total:</strong> 152.5</p>
 </div>
 
@@ -24,12 +24,12 @@ categories: [basketball, preview]
 All that being said, here's how our model prices this game.
 
 ### Spread
-- **Washington St Cougars**: 20.0, Edge For Covering Spread: -4.0%
-- **LSU Tigers**: -20.0, Edge For Covering Spread: -0.8%
+- **Washington St Cougars**: 20.5, Edge For Covering Spread: -1.7%
+- **LSU Tigers**: -20.5, Edge For Covering Spread: -3.5%
 
 ### Moneyline
-- **Washington St Cougars Win Probability**: N/A, Moneyline Edge: 0.0%
-- **LSU Tigers Win Probability**: N/A, Moneyline Edge: 0.0%
+- **Washington St Cougars Win Probability**: 4.8%, Moneyline Edge: -1.0%
+- **LSU Tigers Win Probability**: 95.2%, Moneyline Edge: -2.7%
 
 ### Total
 - **Predicted Total**: 152.0
@@ -42,10 +42,10 @@ To see predictions for spreads, moneylines, and totals for every D1 men's colleg
 
 ### Game Analysis & Betting Breakdown
 #### Setting the Stage
-LSU Tigers (15-17) hosts Washington St Cougars (12-20) at Maravich Assembly Center in a game where the home team finds itself as the underdog in their own building. The early betting action has shaped into LSU Tigers favored by 20.0 points, with the total sitting at 152.5. These numbers tell us a story, but let's dig deeper into what's really happening on the court.
+LSU Tigers (15-17) hosts Washington St Cougars (12-20) at Maravich Assembly Center in a game where the home team finds itself as the underdog in their own building. The early betting action has shaped into LSU Tigers favored by 20.5 points, with the total sitting at 152.5. These numbers tell us a story, but let's dig deeper into what's really happening on the court.
 
 #### Breaking Down the Spread
-The 20.0-point spread screams mismatch. The books are asking Washington St Cougars to hang within two possessions, which based on the profiles, requires LSU Tigers to play below their standard. The total of 152.5 points to a track meet. The books are anticipating fireworks with both teams getting their shots up. 
+The 20.5-point spread screams mismatch. The books are asking Washington St Cougars to hang within two possessions, which based on the profiles, requires LSU Tigers to play below their standard. The total of 152.5 points to a track meet. The books are anticipating fireworks with both teams getting their shots up. 
 
 #### Offensive Firepower
 **Washington St Cougars** bring an offensive efficiency of 109.63 (ranked #142 nationally). They're solid offensively, capable of putting up points but not overwhelming. The three-ball has been a weapon, connecting at 36.5% from deep. They'll look to stretch the floor and create driving lanes through that perimeter threat. 

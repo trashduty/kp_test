@@ -24,17 +24,17 @@ categories: [basketball, preview]
 All that being said, here's how our model prices this game.
 
 ### Spread
-- **Jackson St Tigers**: 34.5, Edge For Covering Spread: **1.2%**
-- **Ole Miss Rebels**: -34.5, Edge For Covering Spread: -6.0%
+- **Jackson St Tigers**: 34.5, Edge For Covering Spread: **1.0%**
+- **Ole Miss Rebels**: -34.5, Edge For Covering Spread: -5.7%
 
 ### Moneyline
 - **Jackson St Tigers Win Probability**: N/A, Moneyline Edge: 0.0%
 - **Ole Miss Rebels Win Probability**: N/A, Moneyline Edge: 0.0%
 
 ### Total
-- **Predicted Total**: 142.5
-- Edge For Covering The Over: -2.4%
-- Edge For Covering The Under: -2.4%
+- **Predicted Total**: 142.0
+- Edge For Covering The Over: -1.6%
+- Edge For Covering The Under: -3.1%
 
 ---
 
