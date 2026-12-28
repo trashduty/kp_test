@@ -9454,5 +9454,13 @@
   "Mt. St. Mary's Mountaineers vs. Marist Red Foxes|Marist Red Foxes|moneyline": {
     "captured_at": "2026-12-28T20:08:00.302429+00:00",
     "edge_type": "moneyline"
+  },
+  "TCU Horned Frogs vs. Oral Roberts Golden Eagles|Oral Roberts Golden Eagles|spread": {
+    "captured_at": "2026-12-28T21:07:18.954774+00:00",
+    "edge_type": "spread"
+  },
+  "Alabama Crimson Tide vs. Samford Bulldogs|Samford Bulldogs|spread": {
+    "captured_at": "2026-12-28T21:07:18.955978+00:00",
+    "edge_type": "spread"
   }
 }
