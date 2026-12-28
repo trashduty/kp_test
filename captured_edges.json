@@ -9462,5 +9462,17 @@
   "Alabama Crimson Tide vs. Samford Bulldogs|Samford Bulldogs|spread": {
     "captured_at": "2026-12-28T21:07:18.955978+00:00",
     "edge_type": "spread"
+  },
+  "Evansville Purple Aces vs. Illinois St Redbirds|Evansville Purple Aces|spread": {
+    "captured_at": "2026-12-28T22:08:22.014603+00:00",
+    "edge_type": "spread"
+  },
+  "Iowa Hawkeyes vs. South Dakota Coyotes|over": {
+    "captured_at": "2026-12-28T22:08:22.015011+00:00",
+    "edge_type": "over"
+  },
+  "Nevada Wolf Pack vs. South Dakota St Jackrabbits|South Dakota St Jackrabbits|spread": {
+    "captured_at": "2026-12-28T22:08:22.015545+00:00",
+    "edge_type": "spread"
   }
 }
