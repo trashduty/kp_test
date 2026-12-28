@@ -1,6 +1,6 @@
 ================================================================================
 Model Performance Analysis Report
-Generated: 2026-12-27 12:14:32 UTC
+Generated: 2026-12-28 12:15:44 UTC
 Last Game Included: 2026-12-24
 This report shows the model's record against the opening lines for spreads, totals, and moneylines.
 ================================================================================
