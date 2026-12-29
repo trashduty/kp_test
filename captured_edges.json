@@ -9558,5 +9558,33 @@
   "Michigan Wolverines vs. Toledo Rockets|Toledo Rockets|spread": {
     "captured_at": "2026-12-29T20:09:05.383991+00:00",
     "edge_type": "spread"
+  },
+  "Loyola (MD) Greyhounds vs. Boston Univ. Terriers|Loyola (MD) Greyhounds|spread": {
+    "captured_at": "2026-12-29T21:07:45.685326+00:00",
+    "edge_type": "spread"
+  },
+  "Ohio State Buckeyes vs. Oregon Ducks|Oregon Ducks|spread": {
+    "captured_at": "2026-12-29T21:07:45.685910+00:00",
+    "edge_type": "spread"
+  },
+  "Navy Midshipmen vs. Lafayette Leopards|Lafayette Leopards|spread": {
+    "captured_at": "2026-12-29T21:07:45.686261+00:00",
+    "edge_type": "spread"
+  },
+  "Northern Kentucky Norse vs. IUPUI Jaguars|under": {
+    "captured_at": "2026-12-29T21:07:45.687986+00:00",
+    "edge_type": "under"
+  },
+  "Duquesne Dukes vs. Davidson Wildcats|Davidson Wildcats|spread": {
+    "captured_at": "2026-12-29T21:07:45.688607+00:00",
+    "edge_type": "spread"
+  },
+  "Duquesne Dukes vs. Davidson Wildcats|Davidson Wildcats|moneyline": {
+    "captured_at": "2026-12-29T21:07:45.688647+00:00",
+    "edge_type": "moneyline"
+  },
+  "George Mason Patriots vs. Richmond Spiders|Richmond Spiders|spread": {
+    "captured_at": "2026-12-29T21:07:45.689177+00:00",
+    "edge_type": "spread"
   }
 }
