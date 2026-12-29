@@ -11,8 +11,8 @@ categories: [basketball, preview]
 
 <div class="betting-lines">
   <h3>Betting Lines</h3>
-  <p><strong>Spread:</strong> Miami Hurricanes -10.5</p>
-  <p><strong>Moneyline:</strong> NC State Wolfpack (+400) | Miami Hurricanes (-550)</p>
+  <p><strong>Spread:</strong> Miami Hurricanes -9.5</p>
+  <p><strong>Moneyline:</strong> NC State Wolfpack (+390) | Miami Hurricanes (-522)</p>
   <p><strong>Total:</strong> 156.5</p>
 </div>
 
@@ -24,17 +24,17 @@ categories: [basketball, preview]
 All that being said, here's how our model prices this game.
 
 ### Spread
-- **NC State Wolfpack**: 10.5, Edge For Covering Spread: -3.5%
-- **Miami Hurricanes**: -10.5, Edge For Covering Spread: -1.5%
+- **NC State Wolfpack**: 9.5, Edge For Covering Spread: -2.4%
+- **Miami Hurricanes**: -9.5, Edge For Covering Spread: -2.4%
 
 ### Moneyline
-- **NC State Wolfpack Win Probability**: 19.1%, Moneyline Edge: -0.9%
-- **Miami Hurricanes Win Probability**: 80.9%, Moneyline Edge: -3.7%
+- **NC State Wolfpack Win Probability**: 19.3%, Moneyline Edge: -1.1%
+- **Miami Hurricanes Win Probability**: 80.7%, Moneyline Edge: -3.2%
 
 ### Total
-- **Predicted Total**: 155.0
-- Edge For Covering The Over: -2.9%
-- Edge For Covering The Under: -1.9%
+- **Predicted Total**: 153.5
+- Edge For Covering The Over: -2.4%
+- Edge For Covering The Under: -2.4%
 
 ---
 
@@ -42,10 +42,10 @@ To see predictions for spreads, moneylines, and totals for every D1 men's colleg
 
 ### Game Analysis & Betting Breakdown
 #### Setting the Stage
-When NC State Wolfpack (20-14) travels to face Miami Hurricanes (26-9) at Watsco Center, we're looking at a matchup between two programs with similar profiles in the national landscape. The early betting action has shaped into Miami Hurricanes favored by 10.5 points, with the total sitting at 156.5. These numbers tell us a story, but let's dig deeper into what's really happening on the court.
+When NC State Wolfpack (20-14) travels to face Miami Hurricanes (26-9) at Watsco Center, we're looking at a matchup between two programs with similar profiles in the national landscape. The early betting action has shaped into Miami Hurricanes favored by 9.5 points, with the total sitting at 156.5. These numbers tell us a story, but let's dig deeper into what's really happening on the court.
 
 #### Breaking Down the Spread
-A spread around 10.5 points tells us Miami Hurricanes has clear advantages, but games aren't played on paper. NC State Wolfpack needs to punch above their weight class to keep this close. The total of 156.5 points to a track meet. The books are anticipating fireworks with both teams getting their shots up. 
+A spread around 9.5 points tells us Miami Hurricanes has clear advantages, but games aren't played on paper. NC State Wolfpack needs to punch above their weight class to keep this close. The total of 156.5 points to a track meet. The books are anticipating fireworks with both teams getting their shots up. 
 
 #### Offensive Firepower
 **NC State Wolfpack** bring an offensive efficiency of 118.41 (ranked #31 nationally). This is an elite offense that can score in multiple ways. The three-ball has been a weapon, connecting at 38.8% from deep. They'll look to stretch the floor and create driving lanes through that perimeter threat. 

@@ -12,7 +12,7 @@ categories: [basketball, preview]
 <div class="betting-lines">
   <h3>Betting Lines</h3>
   <p><strong>Spread:</strong> Virginia Cavaliers -10.5</p>
-  <p><strong>Moneyline:</strong> Virginia Cavaliers (-700) | Clemson Tigers (+500)</p>
+  <p><strong>Moneyline:</strong> Virginia Cavaliers (-550) | Clemson Tigers (+412)</p>
   <p><strong>Total:</strong> 140.5</p>
 </div>
 
@@ -24,17 +24,17 @@ categories: [basketball, preview]
 All that being said, here's how our model prices this game.
 
 ### Spread
-- **Virginia Cavaliers**: -10.5, Edge For Covering Spread: -2.8%
-- **Clemson Tigers**: 10.5, Edge For Covering Spread: -2.2%
+- **Virginia Cavaliers**: -10.5, Edge For Covering Spread: -1.5%
+- **Clemson Tigers**: 10.5, Edge For Covering Spread: -4.1%
 
 ### Moneyline
-- **Virginia Cavaliers Win Probability**: 84.5%, Moneyline Edge: -3.0%
-- **Clemson Tigers Win Probability**: 15.5%, Moneyline Edge: -1.2%
+- **Virginia Cavaliers Win Probability**: 83.1%, Moneyline Edge: -1.5%
+- **Clemson Tigers Win Probability**: 16.9%, Moneyline Edge: -2.7%
 
 ### Total
-- **Predicted Total**: 139.5
-- Edge For Covering The Over: -2.3%
-- Edge For Covering The Under: -2.8%
+- **Predicted Total**: 140.5
+- Edge For Covering The Over: -2.4%
+- Edge For Covering The Under: -2.4%
 
 ---
 

@@ -24,8 +24,8 @@ categories: [basketball, preview]
 All that being said, here's how our model prices this game.
 
 ### Spread
-- **San Diego St Aztecs**: 9.5, Edge For Covering Spread: -1.6%
-- **UCLA Bruins**: -9.5, Edge For Covering Spread: -3.3%
+- **San Diego St Aztecs**: 9.5, Edge For Covering Spread: -0.8%
+- **UCLA Bruins**: -9.5, Edge For Covering Spread: -4.0%
 
 ### Moneyline
 - **San Diego St Aztecs Win Probability**: 21.9%, Moneyline Edge: **0.2%**
@@ -33,8 +33,8 @@ All that being said, here's how our model prices this game.
 
 ### Total
 - **Predicted Total**: 148.0
-- Edge For Covering The Over: -3.7%
-- Edge For Covering The Under: -1.4%
+- Edge For Covering The Over: -3.2%
+- Edge For Covering The Under: -1.6%
 
 ---
 

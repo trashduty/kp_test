@@ -11,8 +11,8 @@ categories: [basketball, preview]
 
 <div class="betting-lines">
   <h3>Betting Lines</h3>
-  <p><strong>Spread:</strong> Syracuse Orange -1.5</p>
-  <p><strong>Moneyline:</strong> Syracuse Orange (-118) | Florida St Seminoles (-102)</p>
+  <p><strong>Spread:</strong> Syracuse Orange -2.5</p>
+  <p><strong>Moneyline:</strong> Syracuse Orange (-136) | Florida St Seminoles (+114)</p>
   <p><strong>Total:</strong> 160.5</p>
 </div>
 
@@ -24,17 +24,17 @@ categories: [basketball, preview]
 All that being said, here's how our model prices this game.
 
 ### Spread
-- **Syracuse Orange**: -1.5, Edge For Covering Spread: -5.6%
-- **Florida St Seminoles**: 1.5, Edge For Covering Spread: **0.8%**
+- **Syracuse Orange**: -2.5, Edge For Covering Spread: -7.2%
+- **Florida St Seminoles**: 2.5, Edge For Covering Spread: **2.4%**
 
 ### Moneyline
-- **Syracuse Orange Win Probability**: 50.4%, Moneyline Edge: -3.8%
-- **Florida St Seminoles Win Probability**: 49.6%, Moneyline Edge: -0.9%
+- **Syracuse Orange Win Probability**: 52.1%, Moneyline Edge: -5.5%
+- **Florida St Seminoles Win Probability**: 47.9%, Moneyline Edge: **1.2%**
 
 ### Total
-- **Predicted Total**: 157.5
-- Edge For Covering The Over: -2.0%
-- Edge For Covering The Under: -2.7%
+- **Predicted Total**: 155.5
+- Edge For Covering The Over: -0.7%
+- Edge For Covering The Under: -4.1%
 
 ---
 
@@ -42,10 +42,10 @@ To see predictions for spreads, moneylines, and totals for every D1 men's colleg
 
 ### Game Analysis & Betting Breakdown
 #### Setting the Stage
-Florida St Seminoles (18-15) hosts Syracuse Orange (15-17) at Donald L. Tucker Center in a game where the home team finds itself as the underdog in their own building. The early betting action has shaped into Syracuse Orange favored by 1.5 points, with the total sitting at 160.5. These numbers tell us a story, but let's dig deeper into what's really happening on the court.
+Florida St Seminoles (18-15) hosts Syracuse Orange (15-17) at Donald L. Tucker Center in a game where the home team finds itself as the underdog in their own building. The early betting action has shaped into Syracuse Orange favored by 2.5 points, with the total sitting at 160.5. These numbers tell us a story, but let's dig deeper into what's really happening on the court.
 
 #### Breaking Down the Spread
-A spread under 3 points suggests the books see this as essentially a coin flip. Syracuse Orange's 1.5-point cushion reflects home court advantage more than a talent gap. The total of 160.5 points to a track meet. The books are anticipating fireworks with both teams getting their shots up. 
+A spread under 3 points suggests the books see this as essentially a coin flip. Syracuse Orange's 2.5-point cushion reflects home court advantage more than a talent gap. The total of 160.5 points to a track meet. The books are anticipating fireworks with both teams getting their shots up. 
 
 #### Offensive Firepower
 **Syracuse Orange** bring an offensive efficiency of 108.57 (ranked #173 nationally). Scoring has been a struggle, and they'll need their best offensive showing to hit their number. Their 32.9% three-point shooting is serviceable but won't scare anyone. 
