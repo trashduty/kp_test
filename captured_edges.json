@@ -9530,5 +9530,33 @@
   "Purdue Boilermakers vs. USC Trojans|Purdue Boilermakers|moneyline": {
     "captured_at": "2026-12-29T19:07:00.887689+00:00",
     "edge_type": "moneyline"
+  },
+  "Nebraska Cornhuskers vs. New Haven Chargers|New Haven Chargers|spread": {
+    "captured_at": "2026-12-29T20:09:05.382253+00:00",
+    "edge_type": "spread"
+  },
+  "Rice Owls vs. Temple Owls|over": {
+    "captured_at": "2026-12-29T20:09:05.382398+00:00",
+    "edge_type": "over"
+  },
+  "Navy Midshipmen vs. Lafayette Leopards|Lafayette Leopards|moneyline": {
+    "captured_at": "2026-12-29T20:09:05.382903+00:00",
+    "edge_type": "moneyline"
+  },
+  "Youngstown St Penguins vs. Northern Illinois Huskies|over": {
+    "captured_at": "2026-12-29T20:09:05.383226+00:00",
+    "edge_type": "over"
+  },
+  "Mercer Bears vs. East Tennessee St Buccaneers|Mercer Bears|spread": {
+    "captured_at": "2026-12-29T20:09:05.383449+00:00",
+    "edge_type": "spread"
+  },
+  "Mercer Bears vs. East Tennessee St Buccaneers|Mercer Bears|moneyline": {
+    "captured_at": "2026-12-29T20:09:05.383478+00:00",
+    "edge_type": "moneyline"
+  },
+  "Michigan Wolverines vs. Toledo Rockets|Toledo Rockets|spread": {
+    "captured_at": "2026-12-29T20:09:05.383991+00:00",
+    "edge_type": "spread"
   }
 }
