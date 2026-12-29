@@ -9518,5 +9518,9 @@
   "Boise State Broncos vs. Lamar Cardinals|under": {
     "captured_at": "2026-12-29T02:19:12.454897+00:00",
     "edge_type": "under"
+  },
+  "Northwestern Wildcats vs. Chicago St Cougars|Chicago St Cougars|spread": {
+    "captured_at": "2026-12-29T03:14:16.073634+00:00",
+    "edge_type": "spread"
   }
 }
