@@ -9486,5 +9486,37 @@
   "Florida Gators vs. LIU Sharks|LIU Sharks|spread": {
     "captured_at": "2026-12-28T23:07:31.324343+00:00",
     "edge_type": "spread"
+  },
+  "Brown Bears vs. Maine Black Bears|Maine Black Bears|spread": {
+    "captured_at": "2026-12-29T02:19:12.449873+00:00",
+    "edge_type": "spread"
+  },
+  "Albany Great Danes vs. Columbia Lions|Columbia Lions|spread": {
+    "captured_at": "2026-12-29T02:19:12.450650+00:00",
+    "edge_type": "spread"
+  },
+  "Albany Great Danes vs. Columbia Lions|Columbia Lions|moneyline": {
+    "captured_at": "2026-12-29T02:19:12.450693+00:00",
+    "edge_type": "moneyline"
+  },
+  "Baylor Bears vs. Miss Valley St Delta Devils|Miss Valley St Delta Devils|spread": {
+    "captured_at": "2026-12-29T02:19:12.450923+00:00",
+    "edge_type": "spread"
+  },
+  "Iowa State Cyclones vs. New Hampshire Wildcats|New Hampshire Wildcats|spread": {
+    "captured_at": "2026-12-29T02:19:12.452419+00:00",
+    "edge_type": "spread"
+  },
+  "Vanderbilt Commodores vs. Alcorn St Braves|Alcorn St Braves|spread": {
+    "captured_at": "2026-12-29T02:19:12.453410+00:00",
+    "edge_type": "spread"
+  },
+  "Arkansas Razorbacks vs. UT Rio Grande Valley Vaqueros|UT Rio Grande Valley Vaqueros|spread": {
+    "captured_at": "2026-12-29T02:19:12.453772+00:00",
+    "edge_type": "spread"
+  },
+  "Boise State Broncos vs. Lamar Cardinals|under": {
+    "captured_at": "2026-12-29T02:19:12.454897+00:00",
+    "edge_type": "under"
   }
 }
