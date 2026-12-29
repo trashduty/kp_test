@@ -9586,5 +9586,29 @@
   "George Mason Patriots vs. Richmond Spiders|Richmond Spiders|spread": {
     "captured_at": "2026-12-29T21:07:45.689177+00:00",
     "edge_type": "spread"
+  },
+  "Holy Cross Crusaders vs. Army Knights|Holy Cross Crusaders|spread": {
+    "captured_at": "2026-12-29T22:06:59.933672+00:00",
+    "edge_type": "spread"
+  },
+  "Fort Wayne Mastodons vs. Robert Morris Colonials|Fort Wayne Mastodons|moneyline": {
+    "captured_at": "2026-12-29T22:06:59.936067+00:00",
+    "edge_type": "moneyline"
+  },
+  "Bucknell Bison vs. Colgate Raiders|Colgate Raiders|moneyline": {
+    "captured_at": "2026-12-29T22:06:59.937512+00:00",
+    "edge_type": "moneyline"
+  },
+  "Virginia Tech Hokies vs. Louisville Cardinals|Virginia Tech Hokies|moneyline": {
+    "captured_at": "2026-12-29T22:06:59.938226+00:00",
+    "edge_type": "moneyline"
+  },
+  "St. Bonaventure Bonnies vs. VCU Rams|St. Bonaventure Bonnies|spread": {
+    "captured_at": "2026-12-29T22:06:59.938930+00:00",
+    "edge_type": "spread"
+  },
+  "Tenn-Martin Skyhawks vs. Morehead St Eagles|Morehead St Eagles|spread": {
+    "captured_at": "2026-12-29T22:06:59.939268+00:00",
+    "edge_type": "spread"
   }
 }
