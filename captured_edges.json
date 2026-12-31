@@ -9646,5 +9646,9 @@
   "CSU Fullerton Titans vs. UC San Diego Tritons|CSU Fullerton Titans|spread": {
     "captured_at": "2026-12-31T00:21:46.126197+00:00",
     "edge_type": "spread"
+  },
+  "Bellarmine Knights vs. North Alabama Lions|Bellarmine Knights|moneyline": {
+    "captured_at": "2026-12-31T03:10:36.339067+00:00",
+    "edge_type": "moneyline"
   }
 }
