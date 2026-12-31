@@ -9642,5 +9642,9 @@
   "Cal Baptist Lancers vs. UC Santa Barbara Gauchos|UC Santa Barbara Gauchos|spread": {
     "captured_at": "2026-12-30T23:07:43.486627+00:00",
     "edge_type": "spread"
+  },
+  "CSU Fullerton Titans vs. UC San Diego Tritons|CSU Fullerton Titans|spread": {
+    "captured_at": "2026-12-31T00:21:46.126197+00:00",
+    "edge_type": "spread"
   }
 }
