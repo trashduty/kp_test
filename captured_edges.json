@@ -9710,5 +9710,25 @@
   "Davidson Wildcats vs. Dayton Flyers|Davidson Wildcats|spread": {
     "captured_at": "2027-01-01T21:06:57.995079+00:00",
     "edge_type": "spread"
+  },
+  "Appalachian St Mountaineers vs. South Alabama Jaguars|Appalachian St Mountaineers|moneyline": {
+    "captured_at": "2027-01-01T23:07:36.014370+00:00",
+    "edge_type": "moneyline"
+  },
+  "Kent State Golden Flashes vs. Buffalo Bulls|Buffalo Bulls|spread": {
+    "captured_at": "2027-01-01T23:07:36.015450+00:00",
+    "edge_type": "spread"
+  },
+  "Valparaiso Beacons vs. Southern Illinois Salukis|Southern Illinois Salukis|spread": {
+    "captured_at": "2027-01-01T23:07:36.016273+00:00",
+    "edge_type": "spread"
+  },
+  "New Mexico St Aggies vs. Missouri St Bears|Missouri St Bears|spread": {
+    "captured_at": "2027-01-01T23:07:36.016825+00:00",
+    "edge_type": "spread"
+  },
+  "SE Missouri St Redhawks vs. Southern Indiana Screaming Eagles|Southern Indiana Screaming Eagles|spread": {
+    "captured_at": "2027-01-01T23:07:36.016989+00:00",
+    "edge_type": "spread"
   }
 }
