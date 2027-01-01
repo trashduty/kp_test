@@ -9706,5 +9706,9 @@
   "Sacramento St Hornets vs. CSU Bakersfield Roadrunners|CSU Bakersfield Roadrunners|spread": {
     "captured_at": "2027-01-01T20:08:17.372199+00:00",
     "edge_type": "spread"
+  },
+  "Davidson Wildcats vs. Dayton Flyers|Davidson Wildcats|spread": {
+    "captured_at": "2027-01-01T21:06:57.995079+00:00",
+    "edge_type": "spread"
   }
 }
