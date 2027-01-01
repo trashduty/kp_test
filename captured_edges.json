@@ -9682,5 +9682,29 @@
   "Wisconsin Badgers vs. Illinois Fighting Illini|under": {
     "captured_at": "2027-01-01T19:06:49.097033+00:00",
     "edge_type": "under"
+  },
+  "Purdue Boilermakers vs. Rutgers Scarlet Knights|Rutgers Scarlet Knights|spread": {
+    "captured_at": "2027-01-01T20:08:17.368735+00:00",
+    "edge_type": "spread"
+  },
+  "Xavier Musketeers vs. Seton Hall Pirates|Seton Hall Pirates|spread": {
+    "captured_at": "2027-01-01T20:08:17.368888+00:00",
+    "edge_type": "spread"
+  },
+  "DePaul Blue Demons vs. Providence Friars|DePaul Blue Demons|moneyline": {
+    "captured_at": "2027-01-01T20:08:17.369921+00:00",
+    "edge_type": "moneyline"
+  },
+  "Davidson Wildcats vs. Dayton Flyers|Davidson Wildcats|moneyline": {
+    "captured_at": "2027-01-01T20:08:17.370385+00:00",
+    "edge_type": "moneyline"
+  },
+  "Virginia Cavaliers vs. SMU Mustangs|SMU Mustangs|spread": {
+    "captured_at": "2027-01-01T20:08:17.371128+00:00",
+    "edge_type": "spread"
+  },
+  "Sacramento St Hornets vs. CSU Bakersfield Roadrunners|CSU Bakersfield Roadrunners|spread": {
+    "captured_at": "2027-01-01T20:08:17.372199+00:00",
+    "edge_type": "spread"
   }
 }
