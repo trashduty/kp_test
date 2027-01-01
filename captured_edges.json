@@ -9650,5 +9650,21 @@
   "Bellarmine Knights vs. North Alabama Lions|Bellarmine Knights|moneyline": {
     "captured_at": "2026-12-31T03:10:36.339067+00:00",
     "edge_type": "moneyline"
+  },
+  "Marist Red Foxes vs. Canisius Golden Griffins|Canisius Golden Griffins|spread": {
+    "captured_at": "2027-01-01T04:10:13.888687+00:00",
+    "edge_type": "spread"
+  },
+  "South Carolina Upstate Spartans vs. UNC Asheville Bulldogs|UNC Asheville Bulldogs|moneyline": {
+    "captured_at": "2027-01-01T04:10:13.888870+00:00",
+    "edge_type": "moneyline"
+  },
+  "Quinnipiac Bobcats vs. Saint Peter's Peacocks|Quinnipiac Bobcats|moneyline": {
+    "captured_at": "2027-01-01T04:10:13.889250+00:00",
+    "edge_type": "moneyline"
+  },
+  "Manhattan Jaspers vs. Merrimack Warriors|Merrimack Warriors|moneyline": {
+    "captured_at": "2027-01-01T04:10:13.889322+00:00",
+    "edge_type": "moneyline"
   }
 }
