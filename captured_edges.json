@@ -9666,5 +9666,9 @@
   "Manhattan Jaspers vs. Merrimack Warriors|Merrimack Warriors|moneyline": {
     "captured_at": "2027-01-01T04:10:13.889322+00:00",
     "edge_type": "moneyline"
+  },
+  "South Carolina Upstate Spartans vs. UNC Asheville Bulldogs|UNC Asheville Bulldogs|spread": {
+    "captured_at": "2027-01-01T07:09:30.172295+00:00",
+    "edge_type": "spread"
   }
 }
