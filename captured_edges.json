@@ -9670,5 +9670,9 @@
   "South Carolina Upstate Spartans vs. UNC Asheville Bulldogs|UNC Asheville Bulldogs|spread": {
     "captured_at": "2027-01-01T07:09:30.172295+00:00",
     "edge_type": "spread"
+  },
+  "Tennessee Volunteers vs. Vanderbilt Commodores|Vanderbilt Commodores|moneyline": {
+    "captured_at": "2027-01-01T15:07:51.039505+00:00",
+    "edge_type": "moneyline"
   }
 }
