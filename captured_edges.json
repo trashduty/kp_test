@@ -9878,5 +9878,9 @@
   "Bellarmine Knights vs. West Georgia Wolves|Bellarmine Knights|moneyline": {
     "captured_at": "2027-01-02T13:07:24.584229+00:00",
     "edge_type": "moneyline"
+  },
+  "Bellarmine Knights vs. West Georgia Wolves|Bellarmine Knights|spread": {
+    "captured_at": "2027-01-02T15:07:07.367513+00:00",
+    "edge_type": "spread"
   }
 }
