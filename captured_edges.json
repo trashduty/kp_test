@@ -9730,5 +9730,65 @@
   "SE Missouri St Redhawks vs. Southern Indiana Screaming Eagles|Southern Indiana Screaming Eagles|spread": {
     "captured_at": "2027-01-01T23:07:36.016989+00:00",
     "edge_type": "spread"
+  },
+  "Old Dominion Monarchs vs. Louisiana Tech Bulldogs|Old Dominion Monarchs|moneyline": {
+    "captured_at": "2027-01-02T00:20:26.167178+00:00",
+    "edge_type": "moneyline"
+  },
+  "Hofstra Pride vs. Stony Brook Seawolves|Hofstra Pride|spread": {
+    "captured_at": "2027-01-02T00:20:26.168005+00:00",
+    "edge_type": "spread"
+  },
+  "Sam Houston St Bearkats vs. Florida Int'l Golden Panthers|Sam Houston St Bearkats|moneyline": {
+    "captured_at": "2027-01-02T00:20:26.168787+00:00",
+    "edge_type": "moneyline"
+  },
+  "UC Riverside Highlanders vs. UC Santa Barbara Gauchos|UC Santa Barbara Gauchos|spread": {
+    "captured_at": "2027-01-02T00:20:26.168979+00:00",
+    "edge_type": "spread"
+  },
+  "UC Riverside Highlanders vs. UC Santa Barbara Gauchos|UC Santa Barbara Gauchos|moneyline": {
+    "captured_at": "2027-01-02T00:20:26.169002+00:00",
+    "edge_type": "moneyline"
+  },
+  "Furman Paladins vs. Tennessee Tech Golden Eagles|Furman Paladins|moneyline": {
+    "captured_at": "2027-01-02T00:20:26.169551+00:00",
+    "edge_type": "moneyline"
+  },
+  "New Mexico St Aggies vs. Missouri St Bears|under": {
+    "captured_at": "2027-01-02T00:20:26.169722+00:00",
+    "edge_type": "under"
+  },
+  "Rhode Island Rams vs. George Mason Patriots|Rhode Island Rams|spread": {
+    "captured_at": "2027-01-02T00:20:26.170229+00:00",
+    "edge_type": "spread"
+  },
+  "Samford Bulldogs vs. East Tennessee St Buccaneers|Samford Bulldogs|moneyline": {
+    "captured_at": "2027-01-02T00:20:26.170629+00:00",
+    "edge_type": "moneyline"
+  },
+  "Idaho State Bengals vs. Northern Arizona Lumberjacks|Northern Arizona Lumberjacks|moneyline": {
+    "captured_at": "2027-01-02T00:20:26.170925+00:00",
+    "edge_type": "moneyline"
+  },
+  "Liberty Flames vs. Delaware Blue Hens|Delaware Blue Hens|spread": {
+    "captured_at": "2027-01-02T00:20:26.171070+00:00",
+    "edge_type": "spread"
+  },
+  "CSU Fullerton Titans vs. UC Irvine Anteaters|UC Irvine Anteaters|moneyline": {
+    "captured_at": "2027-01-02T00:20:26.171379+00:00",
+    "edge_type": "moneyline"
+  },
+  "Portland Pilots vs. Pepperdine Waves|Portland Pilots|spread": {
+    "captured_at": "2027-01-02T00:20:26.171783+00:00",
+    "edge_type": "spread"
+  },
+  "UTEP Miners vs. New Mexico Lobos|UTEP Miners|spread": {
+    "captured_at": "2027-01-02T00:20:26.172124+00:00",
+    "edge_type": "spread"
+  },
+  "Long Beach St 49ers vs. UC San Diego Tritons|over": {
+    "captured_at": "2027-01-02T00:20:26.172477+00:00",
+    "edge_type": "over"
   }
 }
