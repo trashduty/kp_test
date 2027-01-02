@@ -9798,5 +9798,33 @@
   "Eastern Illinois Panthers vs. Tennessee St Tigers|Tennessee St Tigers|spread": {
     "captured_at": "2027-01-02T01:09:05.625087+00:00",
     "edge_type": "spread"
+  },
+  "UMass Lowell River Hawks vs. New Hampshire Wildcats|New Hampshire Wildcats|spread": {
+    "captured_at": "2027-01-02T02:11:04.506249+00:00",
+    "edge_type": "spread"
+  },
+  "LIU Sharks vs. Le Moyne Dolphins|LIU Sharks|spread": {
+    "captured_at": "2027-01-02T02:11:04.507287+00:00",
+    "edge_type": "spread"
+  },
+  "New Haven Chargers vs. Mercyhurst Lakers|New Haven Chargers|spread": {
+    "captured_at": "2027-01-02T02:11:04.507387+00:00",
+    "edge_type": "spread"
+  },
+  "Stonehill Skyhawks vs. Wagner Seahawks|Stonehill Skyhawks|spread": {
+    "captured_at": "2027-01-02T02:11:04.508322+00:00",
+    "edge_type": "spread"
+  },
+  "UNC Greensboro Spartans vs. Wofford Terriers|over": {
+    "captured_at": "2027-01-02T02:11:04.508691+00:00",
+    "edge_type": "over"
+  },
+  "UNC Greensboro Spartans vs. Wofford Terriers|UNC Greensboro Spartans|moneyline": {
+    "captured_at": "2027-01-02T02:11:04.508749+00:00",
+    "edge_type": "moneyline"
+  },
+  "Utah Valley Wolverines vs. CSU Northridge Matadors|under": {
+    "captured_at": "2027-01-02T02:11:04.510377+00:00",
+    "edge_type": "under"
   }
 }
