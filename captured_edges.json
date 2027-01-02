@@ -9870,5 +9870,9 @@
   "Arkansas-Little Rock Trojans vs. Florida Gulf Coast Eagles|Florida Gulf Coast Eagles|spread": {
     "captured_at": "2027-01-02T03:09:31.068425+00:00",
     "edge_type": "spread"
+  },
+  "Prairie View Panthers vs. Grambling St Tigers|Prairie View Panthers|spread": {
+    "captured_at": "2027-01-02T04:09:33.335454+00:00",
+    "edge_type": "spread"
   }
 }
