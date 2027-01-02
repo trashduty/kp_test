@@ -9826,5 +9826,49 @@
   "Utah Valley Wolverines vs. CSU Northridge Matadors|under": {
     "captured_at": "2027-01-02T02:11:04.510377+00:00",
     "edge_type": "under"
+  },
+  "LIU Sharks vs. Le Moyne Dolphins|LIU Sharks|moneyline": {
+    "captured_at": "2027-01-02T03:09:31.053260+00:00",
+    "edge_type": "moneyline"
+  },
+  "Stonehill Skyhawks vs. Wagner Seahawks|Stonehill Skyhawks|moneyline": {
+    "captured_at": "2027-01-02T03:09:31.054874+00:00",
+    "edge_type": "moneyline"
+  },
+  "Chicago St Cougars vs. Central Connecticut St Blue Devils|Chicago St Cougars|moneyline": {
+    "captured_at": "2027-01-02T03:09:31.055035+00:00",
+    "edge_type": "moneyline"
+  },
+  "Binghamton Bearcats vs. Vermont Catamounts|Binghamton Bearcats|spread": {
+    "captured_at": "2027-01-02T03:09:31.056312+00:00",
+    "edge_type": "spread"
+  },
+  "West Florida Argonauts vs. Austin Peay Governors|under": {
+    "captured_at": "2027-01-02T03:09:31.057632+00:00",
+    "edge_type": "under"
+  },
+  "Bryant Bulldogs vs. Maine Black Bears|Maine Black Bears|spread": {
+    "captured_at": "2027-01-02T03:09:31.061113+00:00",
+    "edge_type": "spread"
+  },
+  "Alabama St Hornets vs. Miss Valley St Delta Devils|over": {
+    "captured_at": "2027-01-02T03:09:31.061991+00:00",
+    "edge_type": "over"
+  },
+  "Morgan St Bears vs. Maryland-Eastern Shore Hawks|under": {
+    "captured_at": "2027-01-02T03:09:31.062353+00:00",
+    "edge_type": "under"
+  },
+  "Coppin St Eagles vs. Delaware St Hornets|Coppin St Eagles|moneyline": {
+    "captured_at": "2027-01-02T03:09:31.063589+00:00",
+    "edge_type": "moneyline"
+  },
+  "Loyola (MD) Greyhounds vs. Army Knights|Loyola (MD) Greyhounds|spread": {
+    "captured_at": "2027-01-02T03:09:31.063875+00:00",
+    "edge_type": "spread"
+  },
+  "Arkansas-Little Rock Trojans vs. Florida Gulf Coast Eagles|Florida Gulf Coast Eagles|spread": {
+    "captured_at": "2027-01-02T03:09:31.068425+00:00",
+    "edge_type": "spread"
   }
 }
