@@ -9874,5 +9874,9 @@
   "Prairie View Panthers vs. Grambling St Tigers|Prairie View Panthers|spread": {
     "captured_at": "2027-01-02T04:09:33.335454+00:00",
     "edge_type": "spread"
+  },
+  "Bellarmine Knights vs. West Georgia Wolves|Bellarmine Knights|moneyline": {
+    "captured_at": "2027-01-02T13:07:24.584229+00:00",
+    "edge_type": "moneyline"
   }
 }
