@@ -9790,5 +9790,13 @@
   "Long Beach St 49ers vs. UC San Diego Tritons|over": {
     "captured_at": "2027-01-02T00:20:26.172477+00:00",
     "edge_type": "over"
+  },
+  "Marshall Thundering Herd vs. Arkansas St Red Wolves|Marshall Thundering Herd|spread": {
+    "captured_at": "2027-01-02T01:09:05.624627+00:00",
+    "edge_type": "spread"
+  },
+  "Eastern Illinois Panthers vs. Tennessee St Tigers|Tennessee St Tigers|spread": {
+    "captured_at": "2027-01-02T01:09:05.625087+00:00",
+    "edge_type": "spread"
   }
 }
