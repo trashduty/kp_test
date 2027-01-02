@@ -11,9 +11,9 @@ categories: [basketball, preview]
 
 <div class="betting-lines">
   <h3>Betting Lines</h3>
-  <p><strong>Spread:</strong> Texas Longhorns -3.0</p>
-  <p><strong>Moneyline:</strong> Florida Gators (+126) | Texas Longhorns (-150)</p>
-  <p><strong>Total:</strong> N/A</p>
+  <p><strong>Spread:</strong> Texas Longhorns -1.5</p>
+  <p><strong>Moneyline:</strong> Florida Gators (-100) | Texas Longhorns (-120)</p>
+  <p><strong>Total:</strong> 153.5</p>
 </div>
 
 
@@ -24,17 +24,17 @@ categories: [basketball, preview]
 All that being said, here's how our model prices this game.
 
 ### Spread
-- **Florida Gators**: 3.0, Edge For Covering Spread: -2.4%
-- **Texas Longhorns**: -3.0, Edge For Covering Spread: -2.4%
+- **Florida Gators**: 1.5, Edge For Covering Spread: -5.1%
+- **Texas Longhorns**: -1.5, Edge For Covering Spread: **0.4%**
 
 ### Moneyline
-- **Florida Gators Win Probability**: 40.7%, Moneyline Edge: -3.5%
-- **Texas Longhorns Win Probability**: 59.3%, Moneyline Edge: -0.7%
+- **Florida Gators Win Probability**: 43.9%, Moneyline Edge: -6.1%
+- **Texas Longhorns Win Probability**: 56.1%, Moneyline Edge: **1.5%**
 
 ### Total
-- **Predicted Total**: 154.5
-- Edge For Covering The Over: -2.4%
-- Edge For Covering The Under: -2.4%
+- **Predicted Total**: 153.5
+- Edge For Covering The Over: **0.0%**
+- Edge For Covering The Under: -4.8%
 
 ---
 
@@ -42,10 +42,10 @@ To see predictions for spreads, moneylines, and totals for every D1 men's colleg
 
 ### Game Analysis & Betting Breakdown
 #### Setting the Stage
-Florida Gators (27-8) travels to face Texas Longhorns (21-15) at Moody Center in what shapes up to be a competitive matchup. The early betting action has shaped into Texas Longhorns favored by 3.0 points, with the total sitting at nan. These numbers tell us a story, but let's dig deeper into what's really happening on the court.
+Florida Gators (27-8) travels to face Texas Longhorns (21-15) at Moody Center in what shapes up to be a competitive matchup. The early betting action has shaped into Texas Longhorns favored by 1.5 points, with the total sitting at 153.5. These numbers tell us a story, but let's dig deeper into what's really happening on the court.
 
 #### Breaking Down the Spread
-The 3.0-point spread indicates Texas Longhorns is viewed as the better team, but this isn't an overwhelming edge. Florida Gators has a legitimate path to covering or winning outright. The total of nan points to a track meet. The books are anticipating fireworks with both teams getting their shots up. 
+A spread under 3 points suggests the books see this as essentially a coin flip. Texas Longhorns's 1.5-point cushion reflects home court advantage more than a talent gap. The total of 153.5 points to a track meet. The books are anticipating fireworks with both teams getting their shots up. 
 
 #### Offensive Firepower
 **Florida Gators** bring an offensive efficiency of 120.98 (ranked #9 nationally). This is an elite offense that can score in multiple ways. At 31.2% from three, they can't rely on the arc. Expect a paint-focused attack. 
